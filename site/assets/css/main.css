@@ -4163,6 +4163,7 @@ input[type=color] {
 .tp-hero-3-left-thumb img {
   border-radius: 10px;
   transition: all 0.4s ease;
+  object-fit: cover;
 }
 .tp-hero-3-left-shape {
   position: absolute;
