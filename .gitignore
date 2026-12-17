@@ -12,6 +12,3 @@ app/dados/
 
 # Pacote original do template (licença paga)
 *.zip
-
-# Fotos de levadas com direitos de autor de terceiros: ficam só local até termos fotos próprias
-site/assets/img/levadas/
