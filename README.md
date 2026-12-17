@@ -10,7 +10,7 @@ Comparador de levadas, trilhas e caminhadas: as agências publicam os passeios e
 
 ## Abrir o site
 
-Abra `site/index.html` no navegador.
+Abra `site/home.html` no navegador. O `site/index.html` apenas reencaminha para ela, para o endereço principal do site continuar a funcionar.
 
 ## Pendências do site
 
