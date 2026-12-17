@@ -1,0 +1,14 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+
+# Banco de dados local
+app/dados/
+
+# Pacote original do template (licença paga)
+*.zip
