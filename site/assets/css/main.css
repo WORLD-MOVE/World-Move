@@ -163,6 +163,11 @@ li,
   --tp-grey-3: #f7f9f9;
   --tp-theme-1: #FD4621;
   --tp-border-1: rgba(17, 17, 17, 0.08);
+  --tp-brand-forest: #0B3D2E;
+  --tp-brand-sage: #5E8F6B;
+  --tp-brand-mint: #B7D8B7;
+  --tp-brand-amber: #F4B43E;
+  --tp-brand-cream: #F7F5EB;
 }
 
 * {
