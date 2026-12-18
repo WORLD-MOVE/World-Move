@@ -1,0 +1,100 @@
+// Rodapé World Move (todas as páginas)
+.wm-footer{
+    padding-top: 60px;
+    background: linear-gradient(to bottom, transparent 115px, var(--tp-brand-forest) 115px);
+}
+.wm-footer-banner{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 0 28px 0 0;
+    background: var(--tp-brand-cream);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(11, 61, 46, 0.12);
+}
+.wm-footer-banner-slogan{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 26px 56px 26px 32px;
+    background: var(--tp-brand-forest);
+    border-radius: 0 60px 60px 0;
+    color: var(--tp-brand-amber);
+    & p{
+        margin: 0;
+        font-family: var(--tp-ff-dancing);
+        font-size: 30px;
+        line-height: 1.15;
+        color: var(--tp-common-white);
+        & span{ color: var(--tp-brand-amber); }
+    }
+}
+.wm-footer-banner-features{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    margin: 0;
+    padding: 16px 0;
+    list-style: none;
+    & li{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 0 28px;
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.3;
+        color: var(--tp-brand-forest);
+        &:not(:last-child){ border-right: 1px solid var(--tp-brand-mint); }
+        & i{ font-size: 26px; color: var(--tp-brand-sage); }
+    }
+}
+.wm-footer-banner-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 30px;
+    border-radius: 40px;
+    background: var(--tp-brand-amber);
+    color: var(--tp-brand-forest);
+    font-weight: 600;
+    transition: .3s;
+    &:hover{ background: var(--tp-brand-forest); color: var(--tp-common-white); }
+}
+.wm-footer-main{
+    padding: 50px 0 30px;
+    color: var(--tp-brand-mint);
+    & a{ color: var(--tp-common-white); }
+    & a:hover{ color: var(--tp-brand-amber); }
+}
+.wm-footer-brand{
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(183, 216, 183, 0.3);
+    & p{ margin: 14px 0 0; color: var(--tp-brand-mint); }
+}
+.wm-footer-links{
+    padding: 30px 0 10px;
+    & h4{ margin-bottom: 12px; font-size: 18px; color: var(--tp-common-white); }
+    & ul{ margin: 0 0 20px; padding: 0; list-style: none; }
+    & li{ margin-bottom: 6px; }
+}
+.wm-footer-bottom{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(183, 216, 183, 0.3);
+    & p{ margin: 0; font-size: 14px; color: var(--tp-brand-mint); }
+}
+@media (max-width: 991.98px){
+    .wm-footer-banner{ padding: 0 0 24px; justify-content: center; }
+    .wm-footer-banner-slogan{ width: 100%; border-radius: 0 0 40px 40px; justify-content: center; padding: 22px 20px; }
+    .wm-footer-banner-slogan p{ font-size: 24px; }
+    .wm-footer-banner-features li{ padding: 0 14px; font-size: 13px; }
+}
