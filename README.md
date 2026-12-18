@@ -36,6 +36,8 @@ O site está escrito em português de Portugal. O seletor no cabeçalho troca o 
 
 `site/experiencias.html` lista as levadas com filtros. Os dados estão em `site/assets/js/wm-experiencias-data.js` e, quando houver backend, passam a vir do registo das agências e dos guias com os mesmos campos.
 
+A página funciona como um comparador: barra de pesquisa, filtros rápidos, painel com todos os filtros, várias ofertas por levada e mapa (Leaflet, em `site/assets/vendor/leaflet`, com mapas do OpenStreetMap). O carrossel "As Melhores Experiências" da home usa os mesmos dados (`wm-home-ofertas.js`). A lista oficial de percursos (códigos PR) está em `docs/percursos-oficiais-madeira.md`.
+
 ## Pendências do site
 
 - O endereço `contato@worldmove.example` é provisório: trocar pelo e-mail real da empresa.

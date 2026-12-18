@@ -20,7 +20,8 @@
    <link rel="stylesheet" href="assets/css/range-slider.css">
    <link rel="stylesheet" href="assets/css/animate.css">
    <link rel="stylesheet" href="assets/css/spacing.css">
-   <link rel="stylesheet" href="assets/css/main.css?v=20261218c">
+   <link rel="stylesheet" href="assets/css/main.css?v=20261218d">
+   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
 </head>
 
 <body>
@@ -162,111 +163,142 @@
    <main>
 
       <!-- wm-exp-page-start -->
-      <section class="wm-page-hero">
-         <div class="container">
-            <span class="tp-section-subtitle d-inline-block mb-15">Madeira</span>
-            <h1 class="wm-page-title">Todas as experiências</h1>
-            <p class="wm-page-lead">Compare levadas, veredas, agências e guias locais certificados. Escolha o percurso e reserve em poucos passos.</p>
-         </div>
-      </section>
+      <section class="wm-busca pt-30 pb-80">
+         <div class="wm-busca-wrap">
+            <h1 class="visually-hidden">Todas as experiências</h1>
+            <form class="wm-busca-form" id="wm-filtros" role="search" aria-label="Pesquisa de experiências">
+               <div class="wm-busca-barra">
+                  <label class="wm-busca-campo wm-busca-campo-q">
+                     <span>Levada, zona ou agência</span>
+                     <input type="search" id="wm-q" name="q" placeholder="Ex.: 25 Fontes, Santana, PR 9" autocomplete="off">
+                  </label>
+                  <label class="wm-busca-campo">
+                     <span>Data</span>
+                     <input type="date" id="wm-data" name="data">
+                  </label>
+                  <label class="wm-busca-campo">
+                     <span>Pessoas</span>
+                     <input type="number" id="wm-pessoas" name="pessoas" min="1" max="50" value="2">
+                  </label>
+                  <button type="submit" class="wm-busca-btn" aria-label="Pesquisar"><i class="fa-regular fa-magnifying-glass" aria-hidden="true"></i></button>
+               </div>
 
-      <section class="wm-exp-page pt-40 pb-110">
-         <div class="container">
-            <div class="row">
-               <div class="col-lg-4 col-xl-3">
-                  <button type="button" class="wm-filtros-toggle d-lg-none" id="wm-abrir-filtros" aria-controls="wm-filtros" aria-expanded="false"><i class="fa-regular fa-sliders" aria-hidden="true"></i> Filtros</button>
-                  <form class="wm-filtros" id="wm-filtros" role="search" aria-label="Filtros de pesquisa">
-                     <div class="wm-filtro">
-                        <label class="wm-filtro-titulo" for="wm-q">Pesquisar</label>
-                        <input class="wm-input" type="search" id="wm-q" name="q" placeholder="Levada, zona ou paisagem">
+               <div class="wm-chips" role="group" aria-label="Filtros rápidos">
+                  <button type="button" class="wm-chip wm-chip-filtros" id="wm-abrir-filtros" aria-controls="wm-painel" aria-expanded="false"><i class="fa-regular fa-sliders" aria-hidden="true"></i> <span>Filtros</span> <b class="wm-chip-n" id="wm-n-filtros" hidden></b></button>
+                  <label class="wm-chip wm-chip-select">
+                     <span class="visually-hidden">Ordenar por</span>
+                     <select name="ordem" aria-label="Ordenar por">
+                        <option value="recomendados">Ordenar: recomendados</option>
+                        <option value="procura">Mais procuradas</option>
+                        <option value="preco-asc">Preço: mais baixo primeiro</option>
+                        <option value="preco-desc">Preço: mais alto primeiro</option>
+                        <option value="promocao">Maior desconto</option>
+                        <option value="distancia">Mais perto de mim</option>
+                        <option value="duracao">Duração mais curta</option>
+                        <option value="dificuldade">Dificuldade</option>
+                     </select>
+                  </label>
+                  <button type="button" class="wm-chip" id="wm-perto" aria-pressed="false"><i class="fa-regular fa-location-crosshairs" aria-hidden="true"></i> <span>Perto de mim</span></button>
+                  <label class="wm-chip"><input type="checkbox" name="promocao"> <span>Promoções</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="procuradas"> <span>Mais procuradas</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="servico" value="Guia privado"> <span>Guia turístico privado</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="servico" value="Agência"> <span>Agências</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="transporte" value="Transfer"> <span>Transfer incluído</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="transporte" value="Carro privado"> <span>Carro privado</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="cancelamento"> <span>Cancelamento grátis</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="criancas"> <span>Adequado a crianças</span></label>
+                  <label class="wm-chip"><input type="checkbox" name="dificuldade" value="Fácil"> <span>Fácil</span></label>
+                  <button type="button" class="wm-chip wm-chip-mapa" id="wm-ver-mapa" aria-controls="wm-mapa-col" aria-expanded="false"><i class="fa-regular fa-map" aria-hidden="true"></i> <span>Ver mapa</span></button>
+               </div>
+
+               <div class="wm-painel" id="wm-painel" hidden>
+                  <div class="wm-painel-fundo" data-fechar-painel></div>
+                  <div class="wm-painel-caixa" role="dialog" aria-modal="true" aria-labelledby="wm-painel-titulo">
+                     <div class="wm-painel-topo">
+                        <h2 id="wm-painel-titulo">Filtros</h2>
+                        <button type="button" class="wm-painel-fechar" data-fechar-painel aria-label="Fechar filtros"><i class="fa-regular fa-xmark" aria-hidden="true"></i></button>
                      </div>
-                     <div class="wm-filtro wm-filtro-duplo">
-                        <div>
-                           <label class="wm-filtro-titulo" for="wm-data">Data</label>
-                           <input class="wm-input" type="date" id="wm-data" name="data">
-                        </div>
-                        <div>
-                           <label class="wm-filtro-titulo" for="wm-pessoas">Pessoas</label>
-                           <input class="wm-input" type="number" id="wm-pessoas" name="pessoas" min="1" max="50" value="2">
-                        </div>
-                     </div>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Preço por pessoa (€)</legend>
-                        <div class="wm-filtro-duplo">
-                           <input class="wm-input" type="number" name="preco_min" min="0" step="5" placeholder="Mín." aria-label="Preço mínimo">
-                           <input class="wm-input" type="number" name="preco_max" min="0" step="5" placeholder="Máx." aria-label="Preço máximo">
-                        </div>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Zona</legend>
-                        <div id="wm-f-zona"></div>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Dificuldade</legend>
+                     <div class="wm-painel-corpo">
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Preço por pessoa (€)</legend>
+                           <div class="wm-filtro-duplo">
+                              <input class="wm-input" type="number" name="preco_min" min="0" step="5" placeholder="Mín." aria-label="Preço mínimo">
+                              <input class="wm-input" type="number" name="preco_max" min="0" step="5" placeholder="Máx." aria-label="Preço máximo">
+                           </div>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Agência ou guia</legend>
+                           <div id="wm-f-parceiro"></div>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Transporte</legend>
+                           <label class="wm-check"><input type="checkbox" name="transporte" value="Transfer"> <span>Transfer incluído</span></label>
+                           <label class="wm-check"><input type="checkbox" name="transporte" value="Carro privado"> <span>Carro privado</span></label>
+                           <label class="wm-check"><input type="checkbox" name="transporte" value="Sem transporte"> <span>Encontro no início do trilho</span></label>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Zona</legend>
+                           <div id="wm-f-zona" class="wm-filtro-colunas"></div>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Dificuldade</legend>
                            <label class="wm-check"><input type="checkbox" name="dificuldade" value="Fácil"> <span>Fácil</span></label>
                            <label class="wm-check"><input type="checkbox" name="dificuldade" value="Moderado"> <span>Moderado</span></label>
                            <label class="wm-check"><input type="checkbox" name="dificuldade" value="Desafiante"> <span>Desafiante</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Duração</legend>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Duração</legend>
                            <label class="wm-check"><input type="checkbox" name="duracao" value="curta"> <span>Até 2 horas</span></label>
                            <label class="wm-check"><input type="checkbox" name="duracao" value="media"> <span>2 a 4 horas</span></label>
                            <label class="wm-check"><input type="checkbox" name="duracao" value="longa"> <span>Mais de 4 horas</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Tipo de percurso</legend>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Tipo de percurso</legend>
                            <label class="wm-check"><input type="checkbox" name="tipo" value="Levada"> <span>Levada</span></label>
                            <label class="wm-check"><input type="checkbox" name="tipo" value="Vereda"> <span>Vereda e picos</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Com quem</legend>
-                           <label class="wm-check"><input type="checkbox" name="servico" value="Agência"> <span>Agência</span></label>
-                           <label class="wm-check"><input type="checkbox" name="servico" value="Guia privado"> <span>Guia privado</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Inclui</legend>
-                           <label class="wm-check"><input type="checkbox" name="inclui" value="Transfer"> <span>Transfer de ida e volta</span></label>
+                           <label class="wm-check"><input type="checkbox" name="oficial"> <span>Percurso oficial (PR)</span></label>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Inclui</legend>
                            <label class="wm-check"><input type="checkbox" name="inclui" value="Seguro"> <span>Seguro</span></label>
                            <label class="wm-check"><input type="checkbox" name="inclui" value="Equipamento"> <span>Equipamento (bastões, lanterna)</span></label>
                            <label class="wm-check"><input type="checkbox" name="inclui" value="Refeição"> <span>Refeição ou lanche</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Paisagem</legend>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Paisagem</legend>
                            <label class="wm-check"><input type="checkbox" name="destaque" value="Cascatas"> <span>Cascatas</span></label>
                            <label class="wm-check"><input type="checkbox" name="destaque" value="Laurissilva"> <span>Laurissilva</span></label>
                            <label class="wm-check"><input type="checkbox" name="destaque" value="Miradouros"> <span>Miradouros</span></label>
                            <label class="wm-check"><input type="checkbox" name="destaque" value="Costa"> <span>Costa e mar</span></label>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Idioma do guia</legend>
-                        <div id="wm-f-idioma"></div>
-                     </fieldset>
-                     <fieldset class="wm-filtro">
-                        <legend class="wm-filtro-titulo">Outras opções</legend>
-                        <label class="wm-check"><input type="checkbox" name="criancas"> <span>Adequado a crianças</span></label>
-                        <label class="wm-check"><input type="checkbox" name="sem_tuneis"> <span>Sem túneis</span></label>
-                        <label class="wm-check"><input type="checkbox" name="cancelamento"> <span>Cancelamento grátis</span></label>
-                     </fieldset>
-                     <button type="reset" class="wm-link-btn">Limpar filtros</button>
-                  </form>
-               </div>
-               <div class="col-lg-8 col-xl-9">
-                  <div class="wm-res-barra">
-                     <p id="wm-contador" class="mb-0" aria-live="polite"></p>
-                     <label class="wm-ordem">
-                        <span>Ordenar por</span>
-                        <select class="wm-input" name="ordem" form="wm-filtros">
-                           <option value="recomendados">Recomendados</option>
-                           <option value="preco-asc">Preço: mais baixo</option>
-                           <option value="preco-desc">Preço: mais alto</option>
-                           <option value="duracao">Duração</option>
-                           <option value="dificuldade">Dificuldade</option>
-                        </select>
-                     </label>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Idioma do guia</legend>
+                           <div id="wm-f-idioma"></div>
+                        </fieldset>
+                        <fieldset class="wm-filtro">
+                           <legend class="wm-filtro-titulo">Outras opções</legend>
+                           <label class="wm-check"><input type="checkbox" name="sem_tuneis"> <span>Sem túneis</span></label>
+                           <label class="wm-check"><input type="checkbox" name="com_foto"> <span>Só com fotografias</span></label>
+                        </fieldset>
+                     </div>
+                     <div class="wm-painel-base">
+                        <button type="reset" class="wm-link-btn">Limpar filtros</button>
+                        <button type="button" class="tp-btn" data-fechar-painel>Ver resultados</button>
+                     </div>
                   </div>
-                  <p class="wm-res-nota"><i class="fa-regular fa-circle-info" aria-hidden="true"></i> Preços indicativos. As ofertas das agências e dos guias parceiros aparecem aqui assim que se registarem.</p>
-                  <div id="wm-resultados" class="wm-resultados"></div>
                </div>
+            </form>
+
+            <div class="wm-busca-info">
+               <p id="wm-contador" aria-live="polite"></p>
+               <p class="wm-res-nota"><i class="fa-regular fa-circle-info" aria-hidden="true"></i> Preços indicativos com IVA incluído. As ofertas reais das agências e dos guias aparecem aqui assim que se registarem.</p>
+            </div>
+
+            <div class="wm-busca-grid">
+               <div id="wm-resultados" class="wm-resultados"></div>
+               <aside class="wm-mapa-col" id="wm-mapa-col" aria-label="Mapa das experiências">
+                  <div id="wm-mapa" class="wm-mapa" data-no-translate></div>
+               </aside>
             </div>
          </div>
       </section>
@@ -375,9 +407,10 @@
    <script src="assets/js/ajax-form.js"></script>
    <script src="assets/js/slider-init.js"></script>
    <script src="assets/js/main.js"></script>
-   <script src="assets/js/wm-i18n.js?v=20261218c"></script>
-   <script src="assets/js/wm-experiencias-data.js?v=20261218c"></script>
-   <script src="assets/js/wm-experiencias.js?v=20261218c"></script>
+   <script src="assets/js/wm-i18n.js?v=20261218d"></script>
+   <script src="assets/vendor/leaflet/leaflet.js"></script>
+   <script src="assets/js/wm-experiencias-data.js?v=20261218d"></script>
+   <script src="assets/js/wm-experiencias.js?v=20261218d"></script>
 </body>
 
 </html>

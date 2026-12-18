@@ -20,7 +20,7 @@
    <link rel="stylesheet" href="assets/css/range-slider.css">
    <link rel="stylesheet" href="assets/css/animate.css">
    <link rel="stylesheet" href="assets/css/spacing.css">
-   <link rel="stylesheet" href="assets/css/main.css?v=20261218c">
+   <link rel="stylesheet" href="assets/css/main.css?v=20261218d">
 </head>
 
 <body>
@@ -277,56 +277,25 @@
          <!-- wm-features-end -->
    
          <!-- tp-tour-area-start -->
-         <div class="wm-exp-area pt-110 pb-90">
+         <section class="wm-exp-area pt-110 pb-90" aria-labelledby="wm-exp-titulo">
             <div class="container">
-               <div class="row">
-                  <div class="col-12">
-                     <div class="tp-tour-title-wrap mb-35 wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".4s">
-                        <h4 class="tp-section-title fw-600">As Melhores Experiências</h4>
-                        <p class="tp-hero-3-sub mt-15 mb-0">Explore, reserve e viva momentos únicos na Madeira</p>
-                     </div>
+               <div class="wm-ofertas-topo wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".4s">
+                  <div>
+                     <h2 class="tp-section-title fw-600" id="wm-exp-titulo">As Melhores Experiências</h2>
+                     <p class="tp-hero-3-sub mt-15 mb-0">Explore, reserve e viva momentos únicos na Madeira</p>
                   </div>
-                  <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".3s">
-                     <a class="wm-exp-card" href="tour-details.html">
-                        <div class="wm-exp-thumb">
-                           <img src="assets/img/experiencias/levada-25-fontes.jpg" width="720" height="400" loading="lazy" alt="Levada das 25 Fontes">
-                        </div>
-                        <div class="wm-exp-body">
-                           <h5>Levada das 25 Fontes</h5>
-                           <p class="wm-exp-meta"><span class="wm-exp-level is-facil">Fácil</span> · 3.5h · Rabaçal</p>
-                           <p class="wm-exp-badge"><i class="fa-regular fa-award" aria-hidden="true"></i> Guia Certificado Disponível</p>
-                        </div>
-                     </a>
-                  </div>
-                  <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".4s">
-                     <a class="wm-exp-card" href="tour-details.html">
-                        <div class="wm-exp-thumb">
-                           <img src="assets/img/experiencias/levada-caldeirao-verde.jpg" width="720" height="400" loading="lazy" alt="Levada do Caldeirão Verde">
-                        </div>
-                        <div class="wm-exp-body">
-                           <h5>Levada do Caldeirão Verde</h5>
-                           <p class="wm-exp-meta"><span class="wm-exp-level is-moderado">Moderado</span> · 4.5h · Santana</p>
-                           <p class="wm-exp-badge"><i class="fa-regular fa-award" aria-hidden="true"></i> Agências Ativas Hoje</p>
-                        </div>
-                     </a>
-                  </div>
-                  <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-duration=".9s" data-wow-delay=".5s">
-                     <a class="wm-exp-card" href="tour-details.html">
-                        <div class="wm-exp-thumb">
-                           <img src="assets/img/experiencias/pico-areeiro-pico-ruivo.jpg" width="720" height="400" loading="lazy" alt="Pico do Areeiro ao Pico Ruivo">
-                        </div>
-                        <div class="wm-exp-body">
-                           <h5>Pico do Areeiro ao Pico Ruivo</h5>
-                           <p class="wm-exp-meta"><span class="wm-exp-level is-desafiante">Desafiante</span> · 5h · Santana/Câmara de Lobos</p>
-                        </div>
-                     </a>
-                  </div>
+                  <a class="wm-ofertas-mais" href="experiencias.html">Veja mais ofertas <i class="fa-regular fa-arrow-right" aria-hidden="true"></i></a>
                </div>
-               <div class="text-center mt-20">
+               <div class="wm-ofertas">
+                  <div class="wm-ofertas-trilho" id="wm-ofertas" tabindex="0" aria-label="Ofertas de experiências na Madeira"></div>
+                  <button type="button" class="wm-ofertas-seta is-prev" data-seta="-1" aria-label="Anteriores" hidden><i class="fa-regular fa-chevron-left" aria-hidden="true"></i></button>
+                  <button type="button" class="wm-ofertas-seta is-next" data-seta="1" aria-label="Seguintes"><i class="fa-regular fa-chevron-right" aria-hidden="true"></i></button>
+               </div>
+               <div class="text-center mt-30">
                   <a href="experiencias.html" class="tp-btn">Veja Mais <i class="fa-regular fa-arrow-right" aria-hidden="true"></i></a>
                </div>
             </div>
-         </div>
+         </section>
          <!-- tp-tour-area-end -->
       </div>
 
@@ -594,7 +563,8 @@
                         <span class="wm-plan-who">Guia privado</span>
                         <h4 class="wm-plan-name">Essencial</h4>
                         <p class="wm-plan-price"><strong>0 €</strong> /mês</p>
-                        <p class="wm-plan-fee">+ 15% por reserva</p>
+                        <p class="wm-plan-iva">Sem mensalidade</p>
+                        <p class="wm-plan-fee">+ 15% por reserva (+ IVA)</p>
                         <ul>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Perfil de guia verificado</li>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Reservas e pagamentos online</li>
@@ -607,8 +577,9 @@
                      <div class="wm-plan is-pro">
                         <span class="wm-plan-who">Guia privado</span>
                         <h4 class="wm-plan-name">Pro</h4>
-                        <p class="wm-plan-price"><strong>19 €</strong> /mês</p>
-                        <p class="wm-plan-fee">+ 10% por reserva</p>
+                        <p class="wm-plan-price"><strong>49 €</strong> /mês + IVA</p>
+                        <p class="wm-plan-iva">59,78 € com IVA (22%)</p>
+                        <p class="wm-plan-fee">+ 10% por reserva (+ IVA)</p>
                         <ul>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Tudo do Essencial</li>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Destaque nas pesquisas</li>
@@ -622,7 +593,8 @@
                         <span class="wm-plan-who">Agência</span>
                         <h4 class="wm-plan-name">Essencial</h4>
                         <p class="wm-plan-price"><strong>0 €</strong> /mês</p>
-                        <p class="wm-plan-fee">+ 15% por reserva</p>
+                        <p class="wm-plan-iva">Sem mensalidade</p>
+                        <p class="wm-plan-fee">+ 15% por reserva (+ IVA)</p>
                         <ul>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Página da agência e equipa</li>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Vários guias e percursos</li>
@@ -635,8 +607,9 @@
                      <div class="wm-plan is-pro">
                         <span class="wm-plan-who">Agência</span>
                         <h4 class="wm-plan-name">Pro</h4>
-                        <p class="wm-plan-price"><strong>49 €</strong> /mês</p>
-                        <p class="wm-plan-fee">+ 10% por reserva</p>
+                        <p class="wm-plan-price"><strong>149 €</strong> /mês + IVA</p>
+                        <p class="wm-plan-iva">181,78 € com IVA (22%)</p>
+                        <p class="wm-plan-fee">+ 10% por reserva (+ IVA)</p>
                         <ul>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Tudo do Essencial</li>
                               <li><i class="fa-regular fa-check" aria-hidden="true"></i> Gestão de transfers</li>
@@ -646,7 +619,16 @@
                      </div>
                   </div>
             </div>
-            <p class="wm-plans-note"><i class="fa-regular fa-circle-info" aria-hidden="true"></i> Para o turista: taxa de serviço de 5% por reserva, sempre mostrada antes de pagar. Valores sem IVA, em fase de lançamento.</p>
+            <div class="wm-plans-note">
+               <p><i class="fa-regular fa-circle-info" aria-hidden="true"></i> <strong>Impostos em Portugal.</strong> A World Move fatura a partir da Madeira, por isso às mensalidades, às comissões e à taxa de serviço soma-se IVA de 22% (23% no continente e 16% nos Açores).</p>
+               <ul>
+                  <li>Para o turista: taxa de serviço de 5% + IVA (6,1% no total), sempre mostrada antes de pagar.</li>
+                  <li>O passeio é faturado pela agência ou pelo guia com o IVA que se aplica ao seu caso. As agências de viagens usam o regime especial, em que o IVA incide só sobre a margem.</li>
+                  <li>Restaurantes: IVA de 12% na Madeira (13% no continente) sobre as refeições, faturado pelo restaurante.</li>
+                  <li>A taxa turística municipal aplica-se só ao alojamento, não aos passeios.</li>
+               </ul>
+               <p class="wm-plans-note-fim">Valores de lançamento, sujeitos a confirmação pelo contabilista certificado.</p>
+            </div>
          </div>
       </div>
       <!-- wm-guides-area-end -->
@@ -654,41 +636,86 @@
       <!-- wm-food-area-start -->
       <div class="wm-food-area pt-120 pb-110">
          <div class="container">
-            <div class="text-center mb-50">
+            <div class="text-center mb-45">
                <span class="tp-section-subtitle d-inline-block mb-15">Sabores depois da levada</span>
-               <h2 class="tp-section-title fw-600 mb-15">Fome no fim do trilho? Nós sabemos onde ir.</h2>
-               <p class="wm-food-lead">No fim de cada percurso, sugerimos os restaurantes mais próximos para provar a cozinha tradicional da Madeira antes de voltar para casa.</p>
+               <h2 class="tp-section-title fw-600 mb-15">Com fome depois da levada? Descubra onde comer por perto</h2>
+               <p class="wm-food-lead">Dos sabores mais tradicionais da Madeira aos espaços modernos, encontre o restaurante ideal ao terminar o seu trilho.</p>
             </div>
-            <div class="row mb-30">
-               <div class="col-lg-4 col-md-6">
-                  <div class="wm-food-card">
-                     <span class="wm-food-icon"><i class="fa-solid fa-fish" aria-hidden="true"></i></span>
-                     <h5>Truta de Ribeiro Frio</h5>
-                     <p class="wm-food-place"><i class="fa-regular fa-location-dot" aria-hidden="true"></i> Ribeiro Frio</p>
-                     <p class="wm-food-lev">Perto de: Levada dos Balcões, Levada do Furado</p>
-                     <span class="wm-food-slot">Espaço para restaurante parceiro</span>
-                  </div>
+            <div class="row">
+               <div class="col-lg-4 col-md-6 mb-30">
+                  <article class="wm-food-card">
+                     <div class="wm-food-foto">
+                        <img src="assets/img/restaurantes/tradicional.jpg" width="882" height="306" loading="lazy" alt="Espetada, bolo do caco e milho frito numa mesa de taberna">
+                        <span class="wm-food-badge is-amber"><i class="fa-solid fa-fire" aria-hidden="true"></i> Tradicional e rústico</span>
+                     </div>
+                     <div class="wm-food-corpo">
+                        <h3>Tabernas e sabores da terra</h3>
+                        <ul>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Espetada em pau de louro, picado, bolo do caco e milho frito</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Peixe-espada com banana, lapas e truta de Ribeiro Frio</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Restaurantes típicos perto do fim das levadas</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Recomendados por guias e caminheiros locais</li>
+                        </ul>
+                     </div>
+                  </article>
                </div>
-               <div class="col-lg-4 col-md-6">
-                  <div class="wm-food-card">
-                     <span class="wm-food-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></span>
-                     <h5>Espetada em pau de louro e bolo do caco</h5>
-                     <p class="wm-food-place"><i class="fa-regular fa-location-dot" aria-hidden="true"></i> Santana</p>
-                     <p class="wm-food-lev">Perto de: Levada do Caldeirão Verde, Levada do Rei</p>
-                     <span class="wm-food-slot">Espaço para restaurante parceiro</span>
-                  </div>
+               <div class="col-lg-4 col-md-6 mb-30">
+                  <article class="wm-food-card">
+                     <div class="wm-food-foto">
+                        <img src="assets/img/restaurantes/moderno-vistas.jpg" width="882" height="306" loading="lazy" alt="Esplanada com vista para as montanhas e o mar">
+                        <span class="wm-food-badge is-sage"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Moderno e com vistas</span>
+                     </div>
+                     <div class="wm-food-corpo">
+                        <h3>Esplanadas e espaços modernos</h3>
+                        <ul>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Hambúrgueres, pizzas, sushi, cozinha asiática e internacional</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Opções vegetarianas, veganas e sem glúten</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Vistas panorâmicas sobre as montanhas e o mar</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Menus rápidos e nutritivos para caminhantes</li>
+                        </ul>
+                     </div>
+                  </article>
                </div>
-               <div class="col-lg-4 col-md-6">
-                  <div class="wm-food-card">
-                     <span class="wm-food-icon"><i class="fa-solid fa-bowl-hot" aria-hidden="true"></i></span>
-                     <h5>Sopa de trigo e prego no bolo do caco</h5>
-                     <p class="wm-food-place"><i class="fa-regular fa-location-dot" aria-hidden="true"></i> Rabaçal e Paul da Serra</p>
-                     <p class="wm-food-lev">Perto de: Levada das 25 Fontes, Levada do Risco</p>
-                     <span class="wm-food-slot">Espaço para restaurante parceiro</span>
-                  </div>
+               <div class="col-lg-4 col-md-12 mb-30">
+                  <article class="wm-food-card">
+                     <div class="wm-food-foto">
+                        <img src="assets/img/restaurantes/paragem-transfer.jpg" width="882" height="306" loading="lazy" alt="Bar de petiscos com uma carrinha de transfer à porta">
+                        <span class="wm-food-badge is-forest"><i class="fa-solid fa-van-shuttle" aria-hidden="true"></i> Paragem direta do transfer</span>
+                     </div>
+                     <div class="wm-food-corpo">
+                        <h3>Paragem do transfer à porta</h3>
+                        <ul>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Agências e transfers com paragem direta no restaurante</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Reserve mesa ou faça o pedido ainda no fim do trilho</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Descontos e ofertas exclusivas World Move</li>
+                           <li><i class="fa-regular fa-check" aria-hidden="true"></i> Prontos a receber grupos e caminhantes com fome</li>
+                        </ul>
+                     </div>
+                  </article>
                </div>
             </div>
-            <div class="wm-food-partner">
+            <div class="wm-food-tipos">
+               <p>Todo o tipo de restaurante:</p>
+               <ul>
+                  <li>Tradicional madeirense</li>
+                  <li>Peixe e marisco</li>
+                  <li>Grelhados e espetadas</li>
+                  <li>Pizzaria e italiano</li>
+                  <li>Hambúrgueres</li>
+                  <li>Sushi e asiático</li>
+                  <li>Vegetariano e vegano</li>
+                  <li>Cafés e pastelarias</li>
+                  <li>Snack-bares e petiscos</li>
+                  <li>Cozinha internacional</li>
+                  <li>Bares e poncha</li>
+               </ul>
+            </div>
+            <p class="wm-food-perto"><i class="fa-regular fa-location-dot" aria-hidden="true"></i> Já a preparar: Ribeiro Frio (Balcões e Furado), Santana (Caldeirão Verde e Rei) e Rabaçal (25 Fontes e Risco).</p>
+            <div class="text-center mb-70">
+               <a href="experiencias.html?ordem=distancia" class="tp-btn">Explorar restaurantes perto de si <i class="fa-regular fa-arrow-right" aria-hidden="true"></i></a>
+               <p class="wm-food-registo">Tem um restaurante? <a href="#wm-food-planos">Registe o seu espaço aqui</a></p>
+            </div>
+            <div class="wm-food-partner" id="wm-food-planos">
                <div class="text-center mb-30">
                   <h3 class="wm-plans-title">Tem um restaurante perto de uma levada?</h3>
                   <p class="wm-plans-sub">Apareça a quem acabou de caminhar e está com fome, no sítio certo e à hora certa.</p>
@@ -697,7 +724,7 @@
                <div class="col-lg-4">
                   <div class="wm-plan">
                      <h4 class="wm-plan-name">Listagem local</h4>
-                     <p class="wm-plan-price"><strong>29 €</strong> /mês</p>
+                     <p class="wm-plan-price"><strong>29 €</strong> /mês + IVA</p>
                      <ul>
                         <li><i class="fa-regular fa-check" aria-hidden="true"></i> Aparece nas levadas mais próximas</li>
                         <li><i class="fa-regular fa-check" aria-hidden="true"></i> Menu, horário e direções</li>
@@ -708,7 +735,7 @@
                <div class="col-lg-4">
                   <div class="wm-plan is-pro">
                      <h4 class="wm-plan-name">Destaque</h4>
-                     <p class="wm-plan-price"><strong>79 €</strong> /mês</p>
+                     <p class="wm-plan-price"><strong>79 €</strong> /mês + IVA</p>
                      <ul>
                         <li><i class="fa-regular fa-check" aria-hidden="true"></i> Topo da lista nas levadas próximas</li>
                         <li><i class="fa-regular fa-check" aria-hidden="true"></i> Sugestão na app no fim do percurso</li>
@@ -839,7 +866,9 @@
    <script src="assets/js/ajax-form.js"></script>
    <script src="assets/js/slider-init.js"></script>
    <script src="assets/js/main.js"></script>
-   <script src="assets/js/wm-i18n.js?v=20261218c"></script>
+   <script src="assets/js/wm-i18n.js?v=20261218d"></script>
+   <script src="assets/js/wm-experiencias-data.js?v=20261218d"></script>
+   <script src="assets/js/wm-home-ofertas.js?v=20261218d"></script>
 </body>
 
 </html>
