@@ -14311,28 +14311,6 @@ td.today.active.start-date.active.end-date.available {
   color: var(--tp-brand-mint);
 }
 
-.wm-footer-social {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  margin-bottom: 26px;
-}
-.wm-footer-social a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--tp-common-white);
-  color: var(--tp-brand-forest);
-  font-size: 15px;
-}
-.wm-footer-social a:hover {
-  background: var(--tp-brand-amber);
-  color: var(--tp-brand-forest);
-}
-
 .wm-footer-news-title {
   margin: 0 0 24px;
   font-size: 24px;
@@ -14371,8 +14349,7 @@ td.today.active.start-date.active.end-date.available {
 }
 
 @media (max-width: 991.98px) {
-  .wm-footer-social {
-    justify-content: flex-start;
+  .wm-footer-news-title {
     margin-top: 30px;
   }
 }
@@ -14533,6 +14510,80 @@ td.today.active.start-date.active.end-date.available {
     min-width: 46%;
     justify-content: flex-start;
   }
+}
+.wm-exp-card {
+  display: block;
+  height: calc(100% - 30px);
+  margin-bottom: 30px;
+  overflow: hidden;
+  background: var(--tp-common-white);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(11, 61, 46, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.wm-exp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(11, 61, 46, 0.16);
+}
+.wm-exp-card:hover img {
+  transform: scale(1.04);
+}
+
+.wm-exp-thumb {
+  aspect-ratio: 9/5;
+  overflow: hidden;
+}
+.wm-exp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.wm-exp-body {
+  padding: 18px 20px 20px;
+}
+.wm-exp-body h5 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--tp-brand-forest);
+}
+
+.wm-exp-meta {
+  margin: 0;
+  font-size: 14px;
+  color: var(--tp-grey-1);
+}
+
+.wm-exp-level {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.wm-exp-level.is-facil {
+  background: var(--tp-brand-mint);
+  color: var(--tp-brand-forest);
+}
+.wm-exp-level.is-moderado {
+  background: var(--tp-brand-amber);
+  color: var(--tp-brand-forest);
+}
+.wm-exp-level.is-desafiante {
+  background: var(--tp-brand-forest);
+  color: var(--tp-common-white);
+}
+
+.wm-exp-badge {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--tp-brand-forest);
+}
+.wm-exp-badge i {
+  color: var(--tp-brand-sage);
+  margin-right: 4px;
 }
 
 /*----------------------------------------*/
