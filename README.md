@@ -24,6 +24,18 @@ Abra `site/home.html` no navegador. O `site/index.html` apenas reencaminha para 
 
 As variáveis estão em `site/assets/css/main.css` e em `site/assets/scss/utils/_colors.scss`. Por agora estão só guardadas: o site ainda usa as cores do template.
 
+## Idiomas
+
+O site está escrito em português de Portugal. O seletor no cabeçalho troca o idioma no navegador, sem recarregar páginas diferentes:
+
+- `site/assets/js/wm-i18n.js` faz a troca e guarda a escolha.
+- `site/assets/js/i18n/<código>.js` tem um dicionário por idioma: texto em português → tradução.
+- Ao mudar ou acrescentar um texto em português, acrescente a mesma frase (igual, sem quebras) a cada dicionário. O que não estiver no dicionário fica em português.
+
+## Página de experiências
+
+`site/experiencias.html` lista as levadas com filtros. Os dados estão em `site/assets/js/wm-experiencias-data.js` e, quando houver backend, passam a vir do registo das agências e dos guias com os mesmos campos.
+
 ## Pendências do site
 
 - O endereço `contato@worldmove.example` é provisório: trocar pelo e-mail real da empresa.

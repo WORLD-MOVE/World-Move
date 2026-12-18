@@ -1,3 +1,5 @@
+@use '../../utils' as *;
+
 // Cabeçalho World Move (todas as páginas)
 .wm-header{
     & .tp-main-menu nav > ul > li{
@@ -30,20 +32,55 @@
     transition: .3s;
     &:hover{ background: var(--tp-brand-cream); color: var(--tp-brand-forest); }
 }
-.wm-header-lang{
+.wm-lang{
+    position: relative;
+    margin-right: 12px;
     padding-left: 14px;
     border-left: 1px solid var(--tp-brand-mint);
-    & nav > ul{ margin: 0; padding: 0; list-style: none; }
-    & nav > ul > li{ position: relative; }
-    & nav > ul > li > a{ padding-right: 18px; font-weight: 500; font-size: 15px; color: var(--tp-brand-forest); }
-    & .sub-menu{ width: 180px !important; right: 0; left: auto !important; }
-    & .sub-menu li.active a{ color: var(--tp-brand-sage); }
+    @media #{$xs}{ margin-right: 4px; padding-left: 0; border-left: 0; }
 }
-.wm-header-lang-soon{
-    display: block;
-    padding: 5px 30px;
-    font-size: 14px;
-    color: var(--tp-grey-2);
+.wm-lang-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--tp-brand-forest);
+    transition: background .2s ease;
+    &:hover, &[aria-expanded="true"]{ background: var(--tp-brand-cream); }
+    & .wm-lang-caret{ font-size: 11px; transition: transform .2s ease; }
+    &[aria-expanded="true"] .wm-lang-caret{ transform: rotate(180deg); }
+}
+.wm-lang-list{
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 99;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 8px;
+    width: 400px;
+    max-width: calc(100vw - 24px);
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    border-radius: 14px;
+    background: var(--tp-common-white);
+    box-shadow: 0 14px 40px rgba(11, 61, 46, .18);
+    &[hidden]{ display: none; }
+    @media #{$xs}{ grid-template-columns: 1fr; width: 230px; max-height: 70vh; overflow-y: auto; }
+    & a{
+        display: block;
+        padding: 7px 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        color: var(--tp-brand-forest);
+        &:hover, &:focus-visible{ background: var(--tp-brand-cream); }
+        &[aria-current="true"]{ background: var(--tp-brand-mint); font-weight: 600; }
+    }
 }
 .wm-header-btn{
     align-items: center;

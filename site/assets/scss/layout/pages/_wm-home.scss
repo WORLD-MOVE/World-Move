@@ -1,3 +1,5 @@
+@use '../../utils' as *;
+
 // Home World Move: pesquisa e faixa de vantagens
 .wm-search{
     display: flex;
@@ -84,6 +86,7 @@
         color: var(--tp-brand-forest);
         &:not(:last-child){ border-right: 1px solid var(--tp-brand-mint); }
         & i{ font-size: 28px; color: var(--tp-brand-forest); }
+        & span{ max-width: 110px; }
     }
 }
 @media (max-width: 767.98px){
@@ -118,7 +121,7 @@
     font-size: 13px;
     font-weight: 600;
     &.is-facil{ background: var(--tp-brand-mint); color: var(--tp-brand-forest); }
-    &.is-moderado{ background: var(--tp-brand-amber); color: var(--tp-brand-forest); }
+    &.is-moderado{ background: #FDF1D6; color: #B7791F; }
     &.is-desafiante{ background: #FDE2E0; color: #D92D20; }
 }
 .wm-exp-badge{
@@ -142,7 +145,7 @@
     flex: 0 0 60%;
     padding: 32px 0 32px 32px;
     color: var(--tp-brand-mint);
-    & h3{ margin: 14px 0 12px; font-size: 30px; line-height: 1.15; color: var(--tp-common-white); }
+    & h3{ max-width: 340px; margin: 14px 0 12px; font-size: 30px; line-height: 1.15; color: var(--tp-common-white); }
     & p{ margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--tp-brand-mint); }
 }
 .wm-partner-check{
@@ -194,58 +197,6 @@
     .wm-partner-thumb{ position: relative; width: 100%; height: 200px; order: -1;
         &::before{ background: linear-gradient(to top, var(--tp-brand-forest) 0%, rgba(11, 61, 46, 0) 50%); }
     }
-}
-
-/* World Move Live */
-.wm-live{
-    & .tp-counter-count-item{ text-align: center; }
-}
-.wm-live-dot{
-    position: absolute;
-    top: 8px;
-    right: -26px;
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: var(--tp-brand-sage);
-    animation: wmPulse 2s ease-out infinite;
-}
-@keyframes wmPulse{
-    0%{ box-shadow: 0 0 0 0 rgba(94, 143, 107, .55); }
-    100%{ box-shadow: 0 0 0 12px rgba(94, 143, 107, 0); }
-}
-.wm-live-label{ margin: 0 0 4px; font-size: 18px; font-weight: 600; color: var(--tp-brand-forest); }
-.wm-live-sub{ margin: 0; font-size: 14px; color: var(--tp-grey-1); }
-.wm-live-checks{
-    list-style: none;
-    margin: 50px 0 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 24px;
-    & li{ font-size: 14px; color: var(--tp-grey-1); }
-    & i{ color: var(--tp-brand-sage); margin-right: 4px; }
-}
-
-/* Primeiros parceiros */
-.wm-partners-invite-box{
-    max-width: 620px;
-    margin: 0 auto;
-    & p{ margin: 0 0 20px; font-size: 17px; line-height: 1.6; color: var(--tp-brand-forest); }
-}
-.wm-btn-founder{
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 22px;
-    border-radius: 30px;
-    background: #E5A93C;
-    color: var(--tp-brand-forest);
-    font-size: 15px;
-    font-weight: 600;
-    transition: background .2s ease;
-    &:hover, &:focus-visible{ background: var(--tp-brand-amber); color: var(--tp-brand-forest); }
 }
 
 /* Carrossel de levadas */
@@ -314,7 +265,6 @@
 .wm-levadas-sep{ color: var(--tp-brand-mint); font-size: 18px; }
 @media (prefers-reduced-motion: reduce){
     .wm-levadas-track{ animation: none; }
-    .wm-live-dot{ animation: none; box-shadow: 0 0 0 6px rgba(183, 216, 183, .6); }
 }
 
 /* Quem somos: promessa em vez de avaliação */
@@ -338,4 +288,225 @@
     font-size: 13px;
     font-weight: 400;
     color: var(--tp-grey-1);
+}
+
+/* App em breve */
+.wm-app{
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--tp-brand-forest);
+    padding: 60px 60px 0;
+    @media #{$md, $sm, $xs}{ padding: 40px 24px 0; }
+}
+.wm-app-content{ padding-bottom: 60px; @media #{$md, $sm, $xs}{ padding-bottom: 30px; } }
+.wm-app-tag{
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background: var(--tp-brand-amber);
+    color: var(--tp-brand-forest);
+    font-size: 13px;
+    font-weight: 600;
+}
+.wm-app-title{
+    margin-bottom: 18px;
+    font-size: 36px;
+    line-height: 1.2;
+    color: var(--tp-common-white);
+    @media #{$xs}{ font-size: 28px; }
+}
+.wm-app-checks{
+    list-style: none;
+    margin: 0 0 30px;
+    padding: 0;
+    & li{ margin-bottom: 6px; font-size: 16px; color: var(--tp-brand-cream); }
+    & i{ color: var(--tp-brand-mint); margin-right: 6px; }
+}
+.wm-app-stats{
+    display: flex;
+    gap: 28px;
+    margin-bottom: 30px;
+    & > div{ display: flex; flex-direction: column; }
+    & > div + div{ padding-left: 28px; border-left: 1px solid rgba(247, 245, 235, .25); }
+    & strong{ font-size: 40px; line-height: 1.1; font-weight: 600; color: var(--tp-common-white); }
+    & > div > span{ font-size: 14px; color: var(--tp-brand-mint); }
+}
+.wm-app-stores{ display: flex; flex-wrap: wrap; gap: 12px; }
+.wm-app-store{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border: 1px solid rgba(247, 245, 235, .4);
+    border-radius: 10px;
+    background: rgba(0, 0, 0, .25);
+    color: var(--tp-common-white);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.1;
+    cursor: default;
+    & i{ font-size: 24px; }
+    & small{ display: block; font-size: 11px; font-weight: 400; color: var(--tp-brand-mint); }
+}
+.wm-app-phone-wrap{
+    position: relative;
+    max-width: 300px;
+    margin: 0 auto;
+}
+.wm-app-phone{
+    border: 10px solid #1d2a25;
+    border-bottom: 0;
+    border-radius: 36px 36px 0 0;
+    background: #1d2a25;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+}
+.wm-app-screen{
+    overflow: hidden;
+    border-radius: 26px 26px 0 0;
+    background: var(--tp-common-white);
+    padding-top: 18px;
+    text-align: center;
+}
+.wm-app-logo{ width: 120px; height: auto; margin-bottom: 14px; }
+.wm-app-photo{ display: block; width: 100%; height: 170px; object-fit: cover; }
+.wm-app-card{
+    padding: 14px 16px 22px;
+    text-align: left;
+    & strong{ display: block; font-size: 17px; line-height: 1.25; color: var(--tp-brand-forest); }
+    & span{ display: block; margin-top: 4px; font-size: 13px; color: var(--tp-grey-1); }
+    & .wm-app-card-guide{ color: var(--tp-brand-sage); font-weight: 600; }
+}
+.wm-app-alert{
+    position: absolute;
+    top: 120px;
+    left: -40px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background: var(--tp-brand-sage);
+    color: var(--tp-common-white);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+    @media #{$xs}{ left: -6px; }
+}
+.wm-app-preview{
+    position: absolute;
+    top: 14px;
+    right: -14px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    background: var(--tp-brand-amber);
+    color: var(--tp-brand-forest);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Guias privados e planos */
+.wm-guides-lead, .wm-food-lead{ font-size: 17px; line-height: 1.6; color: var(--tp-grey-1); }
+.wm-food-lead{ max-width: 680px; margin: 0 auto; }
+.wm-guides-features{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    @media #{$xs}{ grid-template-columns: 1fr; }
+    & li{
+        display: flex;
+        gap: 14px;
+        padding: 18px;
+        border-radius: 14px;
+        background: var(--tp-common-white);
+    }
+    & i{ flex: 0 0 auto; font-size: 24px; color: var(--tp-brand-sage); margin-top: 2px; }
+    & span{ font-size: 14px; color: var(--tp-grey-1); }
+    & strong{ display: block; margin-bottom: 2px; font-size: 16px; color: var(--tp-brand-forest); }
+}
+.wm-plans-title{ margin-bottom: 8px; font-size: 30px; color: var(--tp-brand-forest); }
+.wm-plans-sub{ margin: 0; font-size: 16px; color: var(--tp-grey-1); }
+.wm-plan{
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 24px);
+    margin-bottom: 24px;
+    padding: 28px 24px;
+    border: 1px solid rgba(11, 61, 46, .12);
+    border-radius: 18px;
+    background: var(--tp-common-white);
+    & ul{ list-style: none; margin: 0 0 22px; padding: 0; flex: 1; }
+    & li{ margin-bottom: 8px; font-size: 14px; color: var(--tp-brand-forest); }
+    & li i{ color: var(--tp-brand-sage); margin-right: 6px; }
+    &.is-pro{ border-color: var(--tp-brand-sage); box-shadow: 0 12px 30px rgba(11, 61, 46, .1); }
+}
+.wm-plan-who{ font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--tp-brand-sage); }
+.wm-plan-name{ margin: 4px 0 12px; font-size: 22px; color: var(--tp-brand-forest); }
+.wm-plan-price{
+    margin: 0;
+    font-size: 15px;
+    color: var(--tp-grey-1);
+    & strong{ font-size: 36px; font-weight: 600; color: var(--tp-brand-forest); }
+}
+.wm-plan-fee{ margin: 0 0 18px; font-size: 15px; font-weight: 600; color: var(--tp-brand-sage); }
+.wm-plan-btn{
+    display: block;
+    padding: 10px;
+    border-radius: 30px;
+    border: 1px solid var(--tp-brand-forest);
+    text-align: center;
+    font-weight: 600;
+    color: var(--tp-brand-forest);
+    transition: all .2s ease;
+    &:hover, &:focus-visible{ background: var(--tp-brand-forest); color: var(--tp-common-white); }
+    .is-pro &{ background: var(--tp-brand-forest); color: var(--tp-common-white); }
+}
+.wm-plans-note{
+    margin: 10px 0 0;
+    text-align: center;
+    font-size: 14px;
+    color: var(--tp-grey-1);
+    & i{ color: var(--tp-brand-sage); margin-right: 4px; }
+}
+
+/* Restaurantes depois da levada */
+.wm-food-card{
+    height: calc(100% - 24px);
+    margin-bottom: 24px;
+    padding: 26px;
+    border-radius: 18px;
+    background: var(--tp-brand-cream);
+    & h5{ margin: 14px 0 8px; font-size: 20px; color: var(--tp-brand-forest); }
+}
+.wm-food-icon{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: linear-gradient(160deg, var(--tp-brand-mint), var(--tp-brand-sage));
+    color: var(--tp-brand-forest);
+    font-size: 22px;
+}
+.wm-food-place{ margin: 0 0 4px; font-size: 15px; font-weight: 600; color: var(--tp-brand-forest); & i{ color: var(--tp-brand-sage); } }
+.wm-food-lev{ margin: 0 0 14px; font-size: 14px; color: var(--tp-grey-1); }
+.wm-food-slot{
+    display: inline-block;
+    padding: 3px 10px;
+    border: 1px dashed var(--tp-brand-sage);
+    border-radius: 20px;
+    font-size: 12px;
+    color: var(--tp-brand-sage);
+}
+.wm-food-partner{
+    padding: 50px 40px 40px;
+    border-radius: 24px;
+    background: #FBFAF5;
+    @media #{$xs}{ padding: 34px 18px 26px; }
 }
