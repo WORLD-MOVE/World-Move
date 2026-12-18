@@ -20,7 +20,7 @@
     &-item{
         border-radius: 16px;
         padding: 72px 165px 60px 165px;
-        background: #f7f9f9;
+        background: #FBFAF5;
         transition: all .4s ease;
         @media #{$xxl,$xl,$lg,$md,$sm,$xs}{
             padding: 52px 65px 50px 65px;
@@ -38,7 +38,7 @@
         }
         & .swiper-slide-active{
             & .tp-feature-item {
-                background: #fff3ed;
+                background: #FAF9F2;
             }
         }
     }
@@ -48,7 +48,7 @@
             width: 12px;
             height: 12px;
             background: transparent;
-            border: 1px solid #071516;
+            border: 1px solid #0B3D2E;
             &.swiper-pagination-bullet-active{
                 background: var(--tp-theme-1);
                 border-color: var(--tp-theme-1);

@@ -5,19 +5,19 @@
 /*----------------------------------------*/
 .daterangepicker{
     margin-top: 10px;
-    border: 1px solid #e4e4e4;
+    border: 1px solid #E8E9DF;
     border-radius: 32px;
-    box-shadow: 0 10px 30px -10px rgba(20, 20, 20, 0.2);
+    box-shadow: 0 10px 30px -10px rgba(11, 61, 46, 0.2);
     background: var(--tp-common-white);
 }
 .daterangepicker td.disabled, .daterangepicker option.disabled {
     text-decoration: none;
 }
 .daterangepicker td.available:hover, .daterangepicker th.available:hover {
-    background-color: #FFE7E2;
+    background-color: #E1EBD9;
 }
 .daterangepicker td.in-range {
-    background-color: #FFE7E2;
+    background-color: #E1EBD9;
 }
 td.today.active.start-date.active.end-date.available {
     background-color: var(--tp-theme-1);
@@ -64,7 +64,7 @@ td.today.active.start-date.active.end-date.available {
     display: none;
 }
 .drp-calendar.left {
-    border-right: 1px solid #e4e4e4;;
+    border-right: 1px solid #E8E9DF;;
 }
 .daterangepicker .drp-calendar {
     max-width: 320px;

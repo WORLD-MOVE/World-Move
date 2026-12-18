@@ -6,7 +6,7 @@
 
 .#{$theme-prifix}-counter{
     &-bg{
-        background: linear-gradient(90deg, #f7f9f9 0%, #e8fafa 100%);
+        background: linear-gradient(90deg, #FBFAF5 0%, #EDF5ED 100%);
     }
     &-count{
         font-size: 72px;
@@ -20,7 +20,7 @@
         }
         &-item{
             &:not(:last-child){
-                border-right: 1px solid rgba(7, 21, 22,  0.1);
+                border-right: 1px solid rgba(11, 61, 46,  0.1);
                 padding-right: 40px;
                 margin-right: 40px;
                 align-items: center;
@@ -38,7 +38,7 @@
         &-bigcount{
             font-size: 160px;
             letter-spacing: -0.05em;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             @media #{$md,$sm}{
                 font-size: 100px;
             }
@@ -67,7 +67,7 @@
                 content: "";
                 width: 1px;
                 height: 44px;
-                background: rgba(7, 21, 22, 0.2);
+                background: rgba(11, 61, 46, 0.2);
                 right: -130px;
                 top: 17px;
                 @media #{$xxl}{
@@ -141,7 +141,7 @@
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                background: #f7e4fe;
+                background: #EDF5ED;
                 border-radius: 100px;
                 position: relative;
                 z-index: 1;
@@ -150,7 +150,7 @@
                 font-size: 46px;
             }
             & .tp-counter-7-dec {
-                color: #5f556a;
+                color: #4F7265;
             }
             &.column{
                 &-2{

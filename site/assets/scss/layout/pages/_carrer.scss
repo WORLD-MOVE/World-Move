@@ -17,7 +17,7 @@
             letter-spacing: -0.01em;
             & a{
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -33,7 +33,7 @@
                 flex-wrap: wrap;
             }
             &:not(:last-child){
-                border-bottom: 1px solid rgba(16, 16, 16, 0.1);
+                border-bottom: 1px solid rgba(11, 61, 46, 0.1);
             }
         }
         & .tp-btn {
@@ -57,7 +57,7 @@
     }
     &-perks{
         &-icon{
-            background: #f3f6f3;
+            background: #F9F8F0;
             border-radius: 24px;
             padding: 60px 30px 55px 30px;
             & img{
@@ -75,7 +75,7 @@
         &-item{
             &:hover{
                 & .tp-career-perks-title{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -93,7 +93,7 @@
                 letter-spacing: -0.02em;
                 & a{
                     &:hover{
-                        color: var(--tp-theme-1);
+                        color: var(--tp-brand-sage);
                     }
                 }
             }
@@ -110,9 +110,9 @@
         }
     }
     &-flexibility{
-        border: 1px solid rgba(17, 17, 17, 0.06);
+        border: 1px solid rgba(11, 61, 46, 0.06);
         border-radius: 20px;
-        box-shadow: 0 6px 28px 0 rgba(0, 0, 0, 0.03);
+        box-shadow: 0 6px 28px 0 rgba(11, 61, 46, 0.03);
         background: var(--tp-common-white);
         padding: 40px 40px 50px 40px;
         position: sticky;
@@ -123,7 +123,7 @@
         &-subtitle{
             font-weight: 400;
             font-size: 16px;
-            color: #6b6c74;
+            color: #628174;
         }
         &-title{
             font-weight: 500;
@@ -134,7 +134,7 @@
             }
         }
         &-icon{
-            border: 1px solid rgba(17, 16, 19, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             border-radius: 150px;
             width: 50px;
             height: 50px;
@@ -151,7 +151,7 @@
                 font-size: 16px;
                 letter-spacing: -0.02em;
                 &.tp-border{
-                    border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+                    border-bottom: 1px solid rgba(11, 61, 46, 0.1);
                     padding-bottom: 15px;
                     margin-bottom: 20px;
                 }
@@ -189,7 +189,7 @@
                     &:checked{
                         & ~ label{
                             &::after{
-                                border-color: #4d3d30;
+                                border-color: #2A5546;
                                 background: transparent;
                             }
                             &::before{
@@ -219,7 +219,7 @@
                         height: 16px;
                         border-radius: 50%;
                         border: 1px solid transparent;
-                        background: #eaeaea;
+                        background: #EFEFE5;
                         transition: all .4s ease;
                     }
                     &::before{
@@ -260,21 +260,21 @@
             font-size: 28px;
             margin-bottom: 10px;
             display: inline-block;
-            color: #555;
+            color: #43695B;
         }
         &-content p {
             margin-bottom: 15px;
-            color: #666;
+            color: #57786B;
         }
         &-btn {
             padding: 8px 20px;
             border-radius: 30px;
-            border: 1px solid #ddd;
-            background: #fff;
+            border: 1px solid #E0E3D9;
+            background: #FFFFFF;
             transition: 0.3s;
             &:hover {
-                background: #000;
-                color: #fff;
+                background: #0B3D2E;
+                color: #FFFFFF;
             }
         }
         &-box.drag-over {

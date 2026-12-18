@@ -11,12 +11,12 @@
         color: var(--tp-common-black);
         & a{
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
     }
     &-item{
-        border: 1px solid rgba(7, 21, 22, 0.1);
+        border: 1px solid rgba(11, 61, 46, 0.1);
         border-radius: 16px;
         min-height: 144px;
         padding: 32px 20px 20px 20px;
@@ -64,7 +64,7 @@
                             transform: translateY(-1px);
                         }
                         &.active{
-                            color: var(--tp-theme-1);
+                            color: var(--tp-brand-sage);
                             &::before{
                                 width: 100%;
                             }
@@ -79,7 +79,7 @@
                 font-size: 16px;
                 letter-spacing: -0.02em;
                 border-radius: 50px;
-                border: 1px solid rgba(17, 17, 17, 0.1);
+                border: 1px solid rgba(11, 61, 46, 0.1);
                 width: 230px;
                 height: 50px;
                 font-weight: 500px;
@@ -89,7 +89,7 @@
                     width: 195px;
                 }
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                     border-color: var(--tp-theme-1);
                 }
                 &::placeholder{
@@ -109,7 +109,7 @@
         &-select{
             padding-left: 110px;
             margin-left: 30px;
-            border-left: 1px solid rgba(17, 17, 17, 0.1);
+            border-left: 1px solid rgba(11, 61, 46, 0.1);
             @media #{$md,$sm,$xs}{
                 border: none;
                 margin-left: 0;
@@ -127,7 +127,7 @@
                     padding: 18px 24px;
                     display: inline-block;
                     cursor: pointer;
-                    background: #f8f8f8;
+                    background: #FBFAF5;
                     line-height: 1;
                     @media #{$sm,$xs}{
                         padding: 12px 30px;
@@ -162,7 +162,7 @@
                 & button{
                     width: 40px;
                     height: 40px;
-                    border: 1px solid rgba(17, 17, 17, 0.1);
+                    border: 1px solid rgba(11, 61, 46, 0.1);
                     color: var(--tp-common-black);
                     display: flex;
                     border-radius: 100px;

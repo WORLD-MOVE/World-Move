@@ -7,7 +7,7 @@
     &-wrapper {
         padding: 50px 74px 70px;
         background: var(--tp-common-white);
-        box-shadow: 0px 30px 60px rgba(3, 4, 28, 0.1);
+        box-shadow: 0px 30px 60px rgba(11, 61, 46, 0.1);
         border-radius: 12px;
         @media #{$xl}{
             padding: 50px 50px 70px;
@@ -32,7 +32,7 @@
         & p{
             font-size: 16px;
             font-weight: 400;
-            color: #49535B;
+            color: #406658;
             
             & a{
                 position: relative;
@@ -67,7 +67,7 @@
             }
             & a{
                 font-size: 16px;
-                color: #041226;
+                color: #0B3D2E;
                 width: 98px;
                 height: 56px;
                 line-height: 54px;
@@ -76,9 +76,9 @@
                 display: inline-block;
                 
                 backdrop-filter: blur(10px);
-                border: 1px solid rgba(198, 198, 198, 0.4);
+                border: 1px solid rgba(197, 206, 195, 0.4);
                 &:hover{
-                    border-color: rgba(77, 61, 48, 0.2);
+                    border-color: rgba(42, 85, 70, 0.2);
                 }
                 & img{
                     -webkit-transform: translateY(-2px);
@@ -116,16 +116,16 @@
             height: 1px;
             z-index: -1;
             transition: 0.3s;
-            background-color: #C6C6C6;
+            background-color: #C5CEC3;
         }
         & p {
             font-size: 15px;
-            color: #55585B;
+            color: #476C5E;
             margin-bottom: 0;
             padding: 0 20px;
             position: relative;
             display: inline-block;
-            background-color: #fff;
+            background-color: #FFFFFF;
             
             & a{
                 color: var(--tp-common-black);

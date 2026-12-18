@@ -20,13 +20,13 @@
     }
     &-sidebar{
         padding: 43px 28px 45px 28px;
-        border: 1px solid rgba(7, 21, 22, 0.1);
+        border: 1px solid rgba(11, 61, 46, 0.1);
         border-radius: 16px;
-        box-shadow: 0 9px 20px 0 rgba(0, 0, 0, 0.03);
+        box-shadow: 0 9px 20px 0 rgba(11, 61, 46, 0.03);
     }
     &-item{
         &:not(:last-child){
-            border-bottom: 1px solid rgba(7, 21, 22, 0.1);
+            border-bottom: 1px solid rgba(11, 61, 46, 0.1);
             padding-bottom: 35px;
             margin-bottom: 35px;
         }
@@ -75,9 +75,9 @@
                         text-align: center;
                         z-index: -1;
                         @include transition(all, .2s);
-                        border: 1px solid rgba(7, 21, 22, 0.1);
+                        border: 1px solid rgba(11, 61, 46, 0.1);
                         border-radius: 4px;
-                        background: #f7f9f9;
+                        background: #FBFAF5;
                     }
                     &::before{
                         position: absolute;
@@ -108,7 +108,7 @@
         letter-spacing: -0.04em;
         text-decoration: underline;
         text-decoration-skip-ink: none;
-        color: var(--tp-theme-1);
+        color: var(--tp-brand-sage);
         margin-top: 15px;
         &:hover{
             color: var(--tp-common-red);
@@ -120,7 +120,7 @@
             letter-spacing: -0.04em;
             text-decoration: underline;
             text-decoration-skip-ink: none;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             margin-top: 15px;
             &:hover{
                 color: var(--tp-common-red);
@@ -130,7 +130,7 @@
     &-search{
         & .tp-input {
             height: 40px;
-            border-color: rgba(7, 21, 22, 0.1);
+            border-color: rgba(11, 61, 46, 0.1);
             background: transparent;
             width: 100%;
         }
@@ -140,11 +140,11 @@
         &.collapsed-item{
             margin-bottom: 0;
             & .tp-filter-title{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-filter-icon{
                 transform: rotate(0deg);
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             &:has(.tp-filter-item) {
                 padding-bottom: 0;
@@ -156,7 +156,7 @@
         margin-right: 8px;
         transform: translateY(-2px);
         & i{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         &-wrap{
             display: flex;
@@ -211,7 +211,7 @@
         }
         &-close{
             &-btn{
-                background: #151515;
+                background: #0B3D2E;
                 padding: 15px 30px;
                 font-size: 18px;
                 color: rgba($color: $white, $alpha: .7);
@@ -265,6 +265,6 @@
     letter-spacing: -0.04em;
     text-decoration: underline;
     text-decoration-skip-ink: none;
-    color: var(--tp-theme-1);
+    color: var(--tp-brand-sage);
     margin-top: 15px;
 }

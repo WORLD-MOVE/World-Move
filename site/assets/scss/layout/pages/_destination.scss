@@ -63,7 +63,7 @@
             & .tp-tour-dayfilter-thumb::before {
                 height: 100%;
                 border-radius: 12px;
-                background: rgba(7, 21, 22, 0.4);
+                background: rgba(11, 61, 46, 0.4);
                 backdrop-filter: blur(0);
             }
             & .tp-destination-content {
@@ -103,7 +103,7 @@
             border-radius: 36px;
             color: var(--tp-common-black);
             backdrop-filter: blur(4px);
-            box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.15);
+            box-shadow: 0 10px 15px 0 rgba(11, 61, 46, 0.15);
             background: var(--tp-common-white);
             display: inline-block;
             padding: 11px 20px;
@@ -141,7 +141,7 @@
             font-size: 24px;
             & a{
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -199,10 +199,10 @@
                     transform: scaleX(1);
                 }
                 & .tp-destination-3-icon{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
                 & .tp-destination-3-content{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -219,7 +219,7 @@
             }
         }
         &-space{
-            border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+            border-bottom: 1px solid rgba(11, 61, 46, 0.08);
         }
         &-slider{
             & .swiper-slide{
@@ -230,7 +230,7 @@
             position: absolute;
             top: 0;
             left: 0;
-            background: linear-gradient(90deg, #fffefd 0%, #fffefd 41.18%, rgba(255, 254, 254, 0) 100%);
+            background: linear-gradient(90deg, #FFFEFD 0%, #FFFEFD 41.18%, rgba(255, 255, 254, 0) 100%);
             width: 100px;
             height: 55px;
             z-index: 2;
@@ -318,7 +318,7 @@
                 width: 12px;
                 height: 12px;
                 background: transparent;
-                border: 1px solid #071516;
+                border: 1px solid #0B3D2E;
                 &.swiper-pagination-bullet-active{
                     background: var(--tp-theme-1);
                     border-color: var(--tp-theme-1);
@@ -402,7 +402,7 @@
                     }
                 }
                 & .tp-destination-6-title{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }

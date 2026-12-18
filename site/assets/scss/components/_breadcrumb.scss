@@ -20,7 +20,7 @@
         }
         &.fs-112{
             font-size: 112px;
-            text-shadow: 0 10px 16px rgba(0, 0, 0, 0.1);
+            text-shadow: 0 10px 16px rgba(11, 61, 46, 0.1);
             letter-spacing: -0.02em;
             @media #{$lg,$md,$sm}{
                 font-size: 62px;
@@ -79,7 +79,7 @@
         &::before{
             position: absolute;
             content: "";
-            background: rgba(7, 21, 22, 0.4);
+            background: rgba(11, 61, 46, 0.4);
             top: 0;
             left: 0;
             width: 100%;
@@ -106,14 +106,14 @@
                 top: 57%;
             }
             & .current{
-                text-shadow: 0 9px 16px rgba(0, 0, 0, 0.2);
+                text-shadow: 0 9px 16px rgba(11, 61, 46, 0.2);
             }
             & .option {
                 color: var(--tp-common-black);
                 font-weight: 400;
                 font-size: 17px;
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -175,7 +175,7 @@
                 font-weight: 500;
                 color: var(--tp-common-black);
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }

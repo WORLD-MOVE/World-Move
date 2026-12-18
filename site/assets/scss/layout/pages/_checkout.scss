@@ -19,7 +19,7 @@
             margin-bottom: 0;
             padding: 8px 26px;
             display: inline-block;
-            border: 1px dashed #AAB0B2;
+            border: 1px dashed #AAB9AD;
             color: var(--tp-common-black);
             
             & button{
@@ -155,8 +155,8 @@
             &:checked{
                 & ~ label{
                     &::after{
-                        background-color: #4d3d30;
-                        border-color: #4d3d30;
+                        background-color: #2A5546;
+                        border-color: #2A5546;
                     }
                     &::before{
                         visibility: visible;
@@ -168,7 +168,7 @@
 
         & label{
             font-size: 15px;
-            color: #55585B;
+            color: #476C5E;
             position: relative;
             padding-left: 26px;
             z-index: 1;
@@ -182,7 +182,7 @@
                 height: 18px;
                 line-height: 16px;
                 text-align: center;
-                border: 1px solid #C3C7C9;
+                border: 1px solid #C5CEC3;
                 z-index: -1;
                 transition: all .4s ease;
             }
@@ -217,7 +217,7 @@
         &-area{
             padding: 45px 40px 24px;
             background: var(--tp-common-white);
-            box-shadow: 0px 30px 70px rgba(1, 15, 28, 0.1);
+            box-shadow: 0px 30px 70px rgba(11, 61, 46, 0.1);
             border-radius: 12px;
             @media #{$xs}{
                 padding: 45px 25px 24px;
@@ -234,7 +234,7 @@
         // place order
         padding: 44px 50px 50px;
         background: var(--tp-common-white);
-        box-shadow: 0px 30px 70px rgba(1, 15, 28, 0.1);
+        box-shadow: 0px 30px 70px rgba(11, 61, 46, 0.1);
         border-radius: 12px;
         @media #{$lg}{
             padding: 35px 30px;
@@ -255,7 +255,7 @@
     &-payment{
         padding-bottom: 26px;
         margin-bottom: 24px;
-        border-bottom: 1px solid #E0E2E3;
+        border-bottom: 1px solid #E5E7DD;
         &-item{
             &:not(:last-child){
                 margin-bottom: 10px;
@@ -273,7 +273,7 @@
                 &:checked{
                     & ~ .tp-payment-label{
                         &::after{
-                            border-color: #4d3d30;
+                            border-color: #2A5546;
                         }
                         &::before{
                             opacity: 1;
@@ -300,7 +300,7 @@
                     width: 16px;
                     height: 16px;
                     border-radius: 50%;
-                    border: 1px solid #BCBCBC;
+                    border: 1px solid #BAC5BA;
                     transition: all .4s ease;
                 }
                 &::before{
@@ -349,17 +349,17 @@
                 top: 0;
                 width: 16px;
                 height: 16px;
-                background-color: #F6F7F9;
+                background-color: #FBFAF4;
                 @include transform(translateY(3px) rotate(45deg));
             }
             & p{
                 font-size: 14px;
-                color: #55585B;
+                color: #476C5E;
                 margin-bottom: 0;
                 margin-left: 27px;
                 line-height: 1.57;
                 padding: 19px 30px;
-                background-color: #F6F7F9;
+                background-color: #FBFAF4;
             }
         }
         &-form{
@@ -378,7 +378,7 @@
     margin-top: 14px;
     padding: 40px 40px;
     background: var(--tp-common-white);
-    box-shadow: 0px 30px 70px rgba(1, 15, 28, 0.1);
+    box-shadow: 0px 30px 70px rgba(11, 61, 46, 0.1);
     border-radius: 12px;
     &-input{
         margin-bottom: 20px;
@@ -436,7 +436,7 @@
 
         & label{
             font-size: 15px;
-            color: #55585B;
+            color: #476C5E;
             position: relative;
             padding-left: 26px;
             z-index: 1;
@@ -450,7 +450,7 @@
                 height: 18px;
                 line-height: 16px;
                 text-align: center;
-                border: 1px solid #C3C7C9;
+                border: 1px solid #C5CEC3;
                 z-index: -1;
                 transition: all .4s ease;
             }
@@ -540,7 +540,7 @@
                 text-align: center;
                 font-size: 55px;
                 color: var(--tp-common-white);
-                border-bottom: 1px solid #E0E2E3;
+                border-bottom: 1px solid #E5E7DD;
                 border-radius: 50%;
 
                 & svg{
@@ -621,7 +621,7 @@
                     justify-content: space-between;
 
                     &:not(:last-child){
-                        border-bottom: 1px solid #E0E2E3;
+                        border-bottom: 1px solid #E5E7DD;
                     }
                     & span{
                         font-size: 15px;
@@ -665,7 +665,7 @@
                                     &:checked{
                                         & ~ label{
                                             &::after{
-                                                border-color: #4d3d30;
+                                                border-color: #2A5546;
                                             }
                                             &::before{
                                                 opacity: 1;
@@ -695,7 +695,7 @@
                                         width: 16px;
                                         height: 16px;
                                         border-radius: 50%;
-                                        border: 1px solid #BCBCBC;
+                                        border: 1px solid #BAC5BA;
                                         transition: all .4s ease;
                                     }
                                     &::before{
@@ -728,6 +728,6 @@
     }
     &-inner{
         background-color: var(--tp-common-white);
-        box-shadow: 0px 30px 70px rgba(1, 15, 28, 0.1);
+        box-shadow: 0px 30px 70px rgba(11, 61, 46, 0.1);
     }
 }

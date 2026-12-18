@@ -10,7 +10,7 @@
         font-weight: 400;
         font-size: 13px;
         color: var(--tp-common-white);
-        box-shadow: 0 9px 16px 0 rgba(0, 0, 0, 0.12);
+        box-shadow: 0 9px 16px 0 rgba(11, 61, 46, 0.12);
         background: var(--tp-theme-1);
         border-radius: 28px;
         padding: 7px 17px;
@@ -32,7 +32,7 @@
     &-dec{
         font-weight: 500;
         font-size: 18px;
-        color: #e8e8e8;
+        color: #EDEDE3;
     }
     &-shape{
         position: absolute;
@@ -50,7 +50,7 @@
         &::before{
             position: absolute;
             content: "";
-            background: rgba(7, 21, 22, 0.65);
+            background: rgba(11, 61, 46, 0.65);
             top: 0;
             left: 0;
             width: 100%;
@@ -78,13 +78,13 @@
             color: var(--tp-common-white);
             & a{
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
         &-ratings{
             & span{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
         &-subtitle{
@@ -213,7 +213,7 @@
                             font-weight: 400;
                             font-size: 13px;
                             color: var(--tp-common-black);
-                            border: 1px solid rgba(17, 17, 17, 0.08);
+                            border: 1px solid rgba(11, 61, 46, 0.08);
                             border-radius: 50px;
                             padding: 8px 15px;
                             display: inline-block;
@@ -418,7 +418,7 @@
         }
         &-shadow{
             border-radius: 100%;
-            background: #ae59eb;
+            background: #90B498;
             filter: blur(200px);
             width: 380px;
             height: 380px;
@@ -428,7 +428,7 @@
             right: 29%;
             z-index: -1;
             &.two{
-                background: #ce5a8f;
+                background: #0B3D2E;
                 right: auto;
                 left: 0;
                 z-index: -2;
@@ -437,7 +437,7 @@
     }
     &-5{
         &-bg{
-            background: #f7f6f9;
+            background: #FBFAF4;
             border-radius: 32px;
             @media #{$md,$sm,$xs}{
                 background: none;
@@ -533,7 +533,7 @@
         &-title{
             font-size: 62px;
             line-height: 116%;
-            text-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.3);
+            text-shadow: 0 2px 20px 0 rgba(11, 61, 46, 0.3);
             @media #{$sm}{
                 font-size: 42px;
             }
@@ -572,7 +572,7 @@
         &-ptb{
             padding-top: 135px;
             &::before {
-                background: rgba(7, 21, 22, 0.32);
+                background: rgba(11, 61, 46, 0.32);
             }
         }
         &-wrap{

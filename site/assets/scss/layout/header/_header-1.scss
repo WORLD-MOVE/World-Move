@@ -42,7 +42,7 @@
             color: var(--tp-grey-2);
             line-height: 1;
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
         &:has(.tp-input:focus) .tp-header-typing-wrap {
@@ -82,7 +82,7 @@
         gap: 4px;
         width: 36px;
         height: 36px;
-        border: 1px solid rgba(7, 21, 22, 0.1);
+        border: 1px solid rgba(11, 61, 46, 0.1);
         border-radius: 100px;
         padding: 13px 8px;
        & span{
@@ -137,12 +137,12 @@
         }
     }
     &-border{
-        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+        box-shadow: 0 1px 2px 0 rgba(11, 61, 46, 0.1);
     }
     &-cart{
         color: var(--tp-common-black);
         &:hover{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         & span{
             width: 22px;
@@ -169,7 +169,7 @@
                 font-family: var(--tp-ff-inter);
                 font-weight: 500;
                 font-size: 13px;
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
     }
@@ -242,7 +242,7 @@
             }
         }
         & .tp-header-search{
-            border-left: 1px solid rgba(7, 21, 22, 0.2);
+            border-left: 1px solid rgba(11, 61, 46, 0.2);
             padding-left: 23px;
             margin-left: 23px;
         }
@@ -260,7 +260,7 @@
             &::placeholder{
                 font-size: 13px;
                 letter-spacing: -0.03em;
-                color: #5b5f60;
+                color: #4D7163;
             }
         }
         & .tp-header-search-btn {
@@ -281,16 +281,16 @@
                 color: var(--tp-common-black);
             }
             & .tp-menu-dropdown nav ul li.active > a {
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-menu-dropdown nav ul li.active > a::after {
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-main-menu nav > ul > li:hover > a {
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-menu-dropdown nav > ul > li:hover.has-dropdown > a::after {
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-header-cart {
                 color: var(--tp-common-black);
@@ -303,7 +303,7 @@
                 color: var(--tp-common-black);
             }
             & .tp-header-login-btn:hover {
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
             & .tp-header-contact a {
                 color: var(--tp-common-white);
@@ -327,7 +327,7 @@
             color: var(--tp-common-white);
         }
         & .tp-menu-dropdown nav ul li .sub-menu li.active > a {
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         & .tp-menu-dropdown nav > ul > li:hover.has-dropdown > a::after {
             color: var(--tp-common-white);
@@ -366,9 +366,9 @@
     }
     &-5{
         & .tp-header-search .tp-input {
-            box-shadow: 0 4px 11px 0 rgba(0, 0, 0, 0.06);
+            box-shadow: 0 4px 11px 0 rgba(11, 61, 46, 0.06);
             background: var(--tp-common-white);
-            border: 1px solid rgba(17, 17, 17, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             &:focus{
                 border-color: var(--tp-theme-1);
             }

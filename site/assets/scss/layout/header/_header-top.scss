@@ -19,7 +19,7 @@
                             content: "";
                             width: 1px;
                             height: 100%;
-                            background: rgba(95, 85, 106, 0.2);
+                            background: rgba(79, 114, 101, 0.2);
                             margin-left: 20px;
                         }
                     }
@@ -28,7 +28,7 @@
                         font-size: 15px;
                         color: var(--tp-grey-1);
                         &:hover{
-                            color: var(--tp-theme-1);
+                            color: var(--tp-brand-sage);
                         }
                     }
                 }
@@ -41,7 +41,7 @@
                 & span{
                     font-weight: 500;
                     font-size: 16px;
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -78,7 +78,7 @@
                     min-width: max-content;
                     border-radius: 4px;
                     @include transition();
-                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+                    box-shadow: 0 4px 12px rgba(11, 61, 46, 0.1);
                     &.tp-header-top-list-open,
                     &.tp-header-top-currency-list-open{
                         top: 100%;
@@ -91,7 +91,7 @@
                             font-size: 14px;
                             color: var(--tp-common-black);
                             &:hover{
-                                color: var(--tp-theme-1);
+                                color: var(--tp-brand-sage);
                             }
                             & i{
                                 margin-right: 3px;
@@ -123,7 +123,7 @@
             }
         }
         &-spacing{
-            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(11, 61, 46, 0.1);
             padding-top: 6px;
             padding-bottom: 8px;
         }
@@ -133,7 +133,7 @@
             & .tp-header-top-info ul li a {
                 color: var(--tp-common-white);
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
             & .tp-header-top-info ul li:not(:last-child)::after {
@@ -154,7 +154,7 @@
     }
     &-6{
         &-top{
-            border: 1px solid rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             padding: 10px 0;
         }
         &-info{
@@ -162,22 +162,22 @@
                 width: 36px;
                 height: 36px;
                 border-radius: 100%;
-                border: 1px solid rgba(17, 17, 17, 0.1);
+                border: 1px solid rgba(11, 61, 46, 0.1);
                 display: inline-flex;
                 justify-content: center;
                 align-items: center;
-                color: #5f556a;
+                color: #4F7265;
             }
             &-text{
                 & span{
                     font-size: 13px;
-                    color: rgba(0, 0, 0, 0.6);
+                    color: rgba(11, 61, 46, 0.6);
                 }
                 & a{
                     font-size: 14px;
                     color: var(--tp-common-black);
                     &:hover{
-                        color: var(--tp-theme-1);
+                        color: var(--tp-brand-sage);
                     }
                 }
             }

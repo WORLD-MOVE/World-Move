@@ -28,7 +28,7 @@
         position: fixed;
         height: 100%;
         width: 100%;
-        background: #000;
+        background: #0B3D2E;
         z-index: 15;
         opacity: 0;
         transition: .3s;
@@ -62,7 +62,7 @@
             font-size: 28px;
             color: var(--tp-common-black);
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
     }
@@ -90,7 +90,7 @@
             font-size: 16px;
             & a{
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -99,7 +99,7 @@
         & a {
             height: 44px;
             width: 44px;
-            border: 1px solid rgba(7, 21, 22, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             border-radius: 100%;
             display: inline-block;
             text-align: center;

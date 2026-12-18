@@ -57,7 +57,7 @@
         font-size: 100px;
         line-height: .8;
         letter-spacing: -0.05em;
-        background: linear-gradient(180deg, rgba(95, 85, 106, 0.2) 0%, rgba(247, 228, 254, 0) 100%);
+        background: linear-gradient(180deg, rgba(79, 114, 101, 0.2) 0%, rgba(237, 245, 237, 0) 100%);
         background-clip: text;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -68,7 +68,7 @@
         font-size: 28px;
         & a{
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
     }
@@ -101,7 +101,7 @@
             }
             & .tp-about-two-service-icon {
                 background: transparent;
-                border: 1px solid rgba(17, 17, 17, 0.1);
+                border: 1px solid rgba(11, 61, 46, 0.1);
                 @media #{$xs}{
                     margin-bottom: 15px;
                 }

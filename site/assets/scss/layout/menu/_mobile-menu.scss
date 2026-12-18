@@ -20,11 +20,11 @@
                 display: block;
                 padding: 8px 0;
                 color: var(--tp-common-black);
-                border-bottom: 1px solid #ddd;
+                border-bottom: 1px solid #E0E3D9;
             }
             &.active{
                 & > a{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
                 & > button.tp-sidemenu-close{
                     & i{
@@ -46,7 +46,7 @@
     position: absolute;
     right: 0;
     top: 5px;
-    border: 1px solid #ddd;
+    border: 1px solid #E0E3D9;
     font-size: 12px;
     width: 30px;
     height: 30px;

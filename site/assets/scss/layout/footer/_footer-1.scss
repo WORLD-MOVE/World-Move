@@ -8,7 +8,7 @@
     &-subscribe{
         &-form{
             & .tp-input{
-                box-shadow: 0 7px 20px 0 rgba(0, 0, 0, 0.02);
+                box-shadow: 0 7px 20px 0 rgba(11, 61, 46, 0.02);
                 background: var(--tp-common-white);
                 border-radius: 60px;
                 width: 100%;
@@ -21,7 +21,7 @@
                 padding-left: 56px;
                 padding-right: 140px;
                 &:focus{
-                    border-color: rgba(255, 91, 0, 0.3);
+                    border-color: rgba(11, 61, 46, 0.3);
                 }
                 @include placeholder{
                     color: var(--tp-grey-1);
@@ -34,7 +34,7 @@
                     font-weight: 500;
                     color: var(--tp-common-black);
                     &:hover{
-                        color: var(--tp-theme-1);
+                        color: var(--tp-brand-sage);
                     }
                 }
             }
@@ -53,7 +53,7 @@
             font-size: 15px;
             letter-spacing: -0.02em;
             text-transform: uppercase;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             height: 60px;
             line-height: 60px;
             padding: 0 25px;
@@ -65,7 +65,7 @@
                 content: "";
                 width: 1px;
                 height: 30px;
-                background: rgba(255, 91, 0, 0.1);
+                background: rgba(11, 61, 46, 0.1);
                 left: 0;
                 top: 50%;
                 transform: translateY(-50%);
@@ -78,7 +78,7 @@
             }
         }
         &-wrap{
-            border-bottom: 1px solid rgba(0, 53, 50, 0.08);
+            border-bottom: 1px solid rgba(11, 61, 46, 0.08);
         }
     }
     &-shape{
@@ -102,7 +102,7 @@
             margin-right: 10px;
             display: inline-block;
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         } 
     }
@@ -150,9 +150,9 @@
                     & a{
                         font-weight: 400;
                         font-size: 16px;
-                        color: rgba(7, 21, 22, 0.8);
+                        color: rgba(11, 61, 46, 0.8);
                         &:hover{
-                            color: var(--tp-theme-1);
+                            color: var(--tp-brand-sage);
                         }
                     }
                 }
@@ -180,17 +180,17 @@
             letter-spacing: -0.01em;
             color: var(--tp-common-black);
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
         & span{
             font-weight: 400;
             font-size: 16px;
-            color: rgba(7, 21, 22, 0.8);
+            color: rgba(11, 61, 46, 0.8);
         }
         & .phone{
             font-size: 20px;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             &:hover{
                 color: var(--tp-common-black);
             }
@@ -198,7 +198,7 @@
     }
     &-two{
         & .tp-copyright-wrap {
-            border-top: 1px solid rgba(7, 21, 22, 0.1);
+            border-top: 1px solid rgba(11, 61, 46, 0.1);
         }
     }
     &-three{
@@ -212,7 +212,7 @@
             &-form{
                 & .tp-input {
                     box-shadow: none;
-                    background: #f7f9f9;
+                    background: #FBFAF5;
                     padding-left: 30px;
                     padding-right: 75px;
                     &:focus{
@@ -243,7 +243,7 @@
             }
         }
         &-payment{
-            border-top: 1px solid rgba(7, 21, 22,  0.1);
+            border-top: 1px solid rgba(11, 61, 46,  0.1);
             padding-top: 24px;
             margin-top: 4px;
             & .tp-copyright-payment a {
@@ -257,7 +257,7 @@
                 font-size: 16px;
                 color: var(--tp-common-black);
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
                 &:not(:last-child){
                     margin-right: 34px;
@@ -292,7 +292,7 @@
             &-form{
                 & .tp-input {
                     height: 80px;
-                    background: #fefbf5;
+                    background: #FEFBF5;
                     font-size: 16px;
                     &::placeholder{
                         font-size: 16px;
@@ -305,7 +305,7 @@
             }
         }
         & .tp-footer-widget-wrap {
-            border-bottom: 1px solid rgba(0, 53, 50, 0.08);
+            border-bottom: 1px solid rgba(11, 61, 46, 0.08);
         }
         & .tp-footer-widget {
             @media #{$xl,$lg,$md,$sm,$xs}{
@@ -325,7 +325,7 @@
         & p{
             color: var(--tp-common-black);
             & a{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
                 font-weight: 600;
             }
         }

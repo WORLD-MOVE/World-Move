@@ -1,22 +1,22 @@
 $colors: (
     'common': (
-        'white': #ffffff,
-        'white-2': #f2f5f5,
-        'black': #071516,
-        'yellow': #ffa33b,
-        'red': #E52700,
-        'petals': #EBF8EB,
+        'white': #FFFFFF,
+        'white-2': #F8F7EF,
+        'black': #0B3D2E,
+        'yellow': #F4B43E,
+        'red': #0B3D2E,
+        'petals': #EDF6ED,
     ),
     'grey': (
-        '1':#5f556a,
-        '2':#a29f9f,
-        '3':#f7f9f9,
+        '1':#4F7265,
+        '2':#9AADA1,
+        '3':#FBFAF5,
     ),
     'theme': (
-        '1': #FD4621,
+        '1': #0B3D2E,
     ),
     'border': (
-        '1': rgba(17, 17, 17, 0.08),
+        '1': rgba(11, 61, 46, 0.08),
     ),
     // Paleta oficial da marca World Move
     'brand': (
@@ -30,7 +30,7 @@ $colors: (
 
 
 
-$white : #ffffff;
-$black : #071516;
-$theme-primary : #FD4621;
-$border-primary : rgba(17, 17, 17, 0.08);
+$white : #FFFFFF;
+$black : #0B3D2E;
+$theme-primary : #0B3D2E;
+$border-primary : rgba(11, 61, 46, 0.08);

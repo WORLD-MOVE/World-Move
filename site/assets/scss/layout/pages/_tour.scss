@@ -16,12 +16,12 @@
             color: var(--tp-common-black);
             font-size: 16px;
             letter-spacing: -0.02em;
-            border: 1px solid rgba(17, 17, 17, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             border-radius: 50px;
             padding: 11px 24px;
             flex: 0 0 auto;
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
                 border-color: var(--tp-theme-1);
             }
             & svg{
@@ -43,7 +43,7 @@
             color: var(--tp-common-black);
             padding-right: 45px;
             height: 50px;
-            border: 1px solid rgba(17, 17, 17, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             border-radius: 50px;
             line-height: 48px;
             &:after{
@@ -65,7 +65,7 @@
     }
     &-item{
         backdrop-filter: blur(32px);
-        box-shadow: 0 9px 20px 0 rgba(0, 0, 0, 0.05);
+        box-shadow: 0 9px 20px 0 rgba(11, 61, 46, 0.05);
         background: var(--tp-common-white);
         border-radius: 16px;
         &:hover{
@@ -113,7 +113,7 @@
             &::before{
                 position: absolute;
                 content: "";
-                background: rgba(7, 21, 22, 0.2);
+                background: rgba(11, 61, 46, 0.2);
                 width: 100%;
                 height: 100%;
                 top: 0;
@@ -153,12 +153,12 @@
         }
         & a{
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
     }
     &-info{
-        border-bottom: 1px solid rgba(7, 21, 22, 0.1);
+        border-bottom: 1px solid rgba(11, 61, 46, 0.1);
         padding-bottom: 17px;
         margin-bottom: 12px;
         & > span, a{
@@ -189,7 +189,7 @@
                     content: "";
                     width: 1px;
                     height: 20px;
-                    background: rgba(17, 17, 17, 0.08);
+                    background: rgba(11, 61, 46, 0.08);
                     top: 50%;
                     transform: translateY(-50%);
                     right: 0;
@@ -210,7 +210,7 @@
         &-price{
             font-size: 28px;
             letter-spacing: -0.04em;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             font-weight: 600;
             @media #{$lg}{
                 font-size: 22px;
@@ -290,7 +290,7 @@
                 border-radius: 24px;
                 width: 29px;
                 height: 29px;
-                box-shadow: 0 1px 20px 0 rgba(17, 17, 17, 0.25);
+                box-shadow: 0 1px 20px 0 rgba(11, 61, 46, 0.25);
                 background: var(--tp-common-white);
                 color: var(--tp-common-black);
                 display: inline-flex;
@@ -375,7 +375,7 @@
         & .tp-tour-item {
             display: flex;
             align-items: center;
-            border: 1px solid rgba(17, 17, 17, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             border-radius: 16px;
             padding: 25px;
             @media #{$sm,$xs}{
@@ -437,7 +437,7 @@
             }
             & .tp-tour-info > span, .tp-tour-info a {
                 & svg{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
             & .tp-tour-info > span:not(:last-child), .tp-tour-info a:not(:last-child) {
@@ -568,7 +568,7 @@
         &-gg{
             &-rating{
                 & span{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                     line-height: 1;
                 }
                 & .rating-count{
@@ -583,7 +583,7 @@
                     color: var(--tp-grey-1);
                 }
                 &-wrap{
-                    background: #f5f7f7;
+                    background: #FAF9F2;
                     border-radius: 16px;
                     padding: 45px 60px 50px 50px;
                     @media #{$lg,$md,$sm,$xs}{
@@ -610,7 +610,7 @@
     }
     &-red{
         & .tp-tour-info > span svg, .tp-tour-info a svg {
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
     }
     &-tab{
@@ -629,7 +629,7 @@
                     font-size: 16px;
                     letter-spacing: -0.02em;
                     color: var(--tp-common-black);
-                    border: 1px solid rgba(0, 53, 50, 0.1);
+                    border: 1px solid rgba(11, 61, 46, 0.1);
                     border-radius: 50px;
                     padding: 16px 24px;
                     display: inline-block;
@@ -683,9 +683,9 @@
 .tour-checkout{
     &-sidebar{
         &-wrap{
-            border: 1px solid rgba(17, 17, 17, 0.06);
+            border: 1px solid rgba(11, 61, 46, 0.06);
             border-radius: 16px;
-            box-shadow: 0 6px 28px 0 rgba(0, 0, 0, 0.03);
+            box-shadow: 0 6px 28px 0 rgba(11, 61, 46, 0.03);
             background: var(--tp-common-white);
             padding: 32px 32px 25px 32px;
         }
@@ -705,7 +705,7 @@
             line-height: 150%;
             & a{
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -722,7 +722,7 @@
         }
     }
     &-border{
-        border-bottom: 1px solid rgba(7, 21, 22,  0.1);
+        border-bottom: 1px solid rgba(11, 61, 46,  0.1);
         padding-bottom: 24px;
         margin-bottom: 24px;
     }
@@ -763,7 +763,7 @@
             font-weight: 500;
         }
         & .tp-checkout-login-form-reveal-btn{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             font-size: 16px;
             font-weight: 500;
             &::after{
@@ -772,7 +772,7 @@
         }
     }
     &-subtotal{
-        background: #f9f9f9;
+        background: #FCFBF6;
         padding: 15px 20px;
         border-radius: 4px;
         & .value{
@@ -782,7 +782,7 @@
         & .price{
             font-size: 18px;
             font-weight: 600;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         &.total{
             & .value{
@@ -795,9 +795,9 @@
     }
     &-form{
         &-single{
-            border: 1px solid rgba(17, 17, 17, 0.06);
+            border: 1px solid rgba(11, 61, 46, 0.06);
             border-radius: 16px;
-            box-shadow: 0 6px 28px 0 rgba(0, 0, 0, 0.03);
+            box-shadow: 0 6px 28px 0 rgba(11, 61, 46, 0.03);
             background: var(--tp-common-white);
             padding: 32px 32px 25px 32px;
             & .tp-review-input .tp-select {

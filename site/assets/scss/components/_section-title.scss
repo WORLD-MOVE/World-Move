@@ -9,8 +9,8 @@
         font-weight: 600;
         font-size: 14px;
         text-transform: uppercase;
-        color: var(--tp-theme-1);
-        border: 1px solid rgba(253, 70, 33, 0.1);
+        color: var(--tp-brand-sage);
+        border: 1px solid rgba(11, 61, 46, 0.1);
         border-radius: 23px;
         line-height: 1;
         padding: 7px 16px;
@@ -19,7 +19,7 @@
         line-height: 1;
         font-size: 52px;
         & span{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         @media #{$lg,$md,$sm}{
             font-size: 42px;
@@ -57,14 +57,14 @@
             font-weight: 500;
             font-size: 14px;
             text-transform: uppercase;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
     }
     &-5{
         &-subtitle{
             font-family: var(--tp-ff-dancing);
             font-size: 28px;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
     }
 }

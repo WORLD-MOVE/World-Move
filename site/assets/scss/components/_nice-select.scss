@@ -5,9 +5,9 @@
 
 .nice-select{
     -webkit-tap-highlight-color: transparent;
-	background-color: #fff;
+	background-color: #FFFFFF;
 	border-radius: 5px;
-	border: solid 1px #e8e8e8;
+	border: solid 1px #EDEDE3;
 	box-sizing: border-box;
 	clear: both;
 	cursor: pointer;
@@ -33,13 +33,13 @@
 	width: auto;
 
     &:hover{
-        border-color: #dbdbdb;
+        border-color: #DEE1D7;
     }
 
     &:active,
     &.open,
     &:focus{
-        border-color: #999;
+        border-color: #92A69A;
     }
 
     &::after{
@@ -74,12 +74,12 @@
     }
 
     &.disabled{
-        border-color: #ededed;
-        color: #999;
+        border-color: #F2F1E7;
+        color: #92A69A;
         pointer-events: none;
 
         &::after{
-            border-color: #cccccc;
+            border-color: #CCD4C9;
         }
     }
 
@@ -118,9 +118,9 @@
     }
 
     & .list{
-        background-color: #fff;
+        background-color: #FFFFFF;
         border-radius: 5px;
-        box-shadow: 0 0 0 1px rgba(68, 68, 68, 0.11);
+        box-shadow: 0 0 0 1px rgba(48, 90, 76, 0.11);
         box-sizing: border-box;
         margin-top: 4px;
         opacity: 0;
@@ -155,15 +155,15 @@
         -webkit-transition: all 0.2s;
         transition: all 0.2s;
         &.selected{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         &.disabled{
             background-color: transparent;
-            color: #999;
+            color: #92A69A;
             cursor: default;
         }
         &:hover{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
     }
 }

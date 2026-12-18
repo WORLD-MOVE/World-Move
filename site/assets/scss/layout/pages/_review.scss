@@ -16,7 +16,7 @@
         align-items: center;
         margin-bottom: 26px;
         &-star{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
             font-size: 18px;
             transform: translateY(-2px);
             margin-right: 8px;
@@ -48,7 +48,7 @@
         }
         &-bar{
             width: 100%;
-            background: rgba(20, 20, 20, 0.1);
+            background: rgba(11, 61, 46, 0.1);
             border-radius: 5px;
             min-width: 170px;
             height: 4px;
@@ -86,7 +86,7 @@
     }
     &-rates{
         & span{
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         &-wrap{
             & ul{
@@ -136,7 +136,7 @@
             display: block;
             width: 18px;
             height: 18px;
-            border: 1px solid #e4e4e4;
+            border: 1px solid #E8E9DF;
             outline: none;
             flex : 0 0 auto;
             background: var(--tp-common-white);
@@ -176,7 +176,7 @@
                 display: inline-block;
                 color: var(--tp-common-black);
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -185,7 +185,7 @@
         &-score{
             font-weight: 400;
             font-size: 15px;
-            color: var(--tp-theme-1);
+            color: var(--tp-brand-sage);
         }
         &-dec{
             font-weight: 500;
@@ -231,7 +231,7 @@
                 align-items: center;
                 margin-right: 15px;
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
                 & svg{
                     margin-right: 5px;
@@ -246,11 +246,11 @@
         &-rating{
             & span{
                 font-size: 12px;
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
         &-item{
-            border-top: 1px solid rgba(20, 20, 20, 0.1);
+            border-top: 1px solid rgba(11, 61, 46, 0.1);
             padding-top: 32px;
             margin-bottom: 15px;
             &.children{
@@ -305,7 +305,7 @@
                     width: 4px;
                     height: 4px;
                     border-radius: 20px;
-                    background: #dedede;
+                    background: #E1E4D9;
                     left: -2px;
                     top: 50%;
                     transform: translateY(-1px);

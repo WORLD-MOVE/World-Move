@@ -13,8 +13,8 @@
         }
     }
     &-info{
-        border-top: 1px solid rgba(7, 21, 22, 0.1);
-        border-bottom: 1px solid rgba(7, 21, 22, 0.1);
+        border-top: 1px solid rgba(11, 61, 46, 0.1);
+        border-bottom: 1px solid rgba(11, 61, 46, 0.1);
         padding-top: 32px;
         margin-top: 32px;
         &-wrap{
@@ -47,7 +47,7 @@
                 letter-spacing: -0.03em;
                 color: var(--tp-common-black);
                 &:hover{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                 }
             }
         }
@@ -58,11 +58,11 @@
             font-size: 16px;
             color: var(--tp-grey-1);
             & span{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
             }
         }
         & .tp-review-input .tp-input {
-            border: 1px solid rgba(7, 21, 22, 0.1);
+            border: 1px solid rgba(11, 61, 46, 0.1);
             background: none;
             font-size: 15px;
             height: 60px;

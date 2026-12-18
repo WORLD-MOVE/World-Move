@@ -53,8 +53,8 @@
       width: 40px;
       line-height: 40px;
       background: var(--tp-common-white);
-      border: 1px solid #DFE0E1;
-      box-shadow: 0px 1px 1px rgba(1, 15, 28, 0.1);
+      border: 1px solid #E3E6DB;
+      box-shadow: 0px 1px 1px rgba(11, 61, 46, 0.1);
       margin-bottom: 4px;
       border-radius: 50px;
       &:last-child{
@@ -75,7 +75,7 @@
         color: var(--tp-common-white);
         border-color: var(--tp-common-black);
         background: var(--tp-common-black);
-        box-shadow: 0px 1px 1px rgba(1, 15, 28, 0.1);
+        box-shadow: 0px 1px 1px rgba(11, 61, 46, 0.1);
         #{$self}{
           &-tooltip{
             visibility: visible;
@@ -173,7 +173,7 @@
     
     & a{
       &:hover{
-        color: var(--tp-theme-1);
+        color: var(--tp-brand-sage);
       }
     }
   }
@@ -198,7 +198,7 @@
       display: inline-block;
       padding: 4px 10px;
       text-align: center;
-      background-color: #F0A750;
+      background-color: #F4B43E;
       border-radius: 50px;
       color: var(--tp-common-white);
       font-weight: 500;
@@ -206,7 +206,7 @@
       letter-spacing: -0.02em;
       line-height: 1;
       &.on-sale{
-        background: #F03E3E;
+        background: #0B3D2E;
       }
     }
   }
@@ -226,10 +226,10 @@
           right: 15px;
         }
         & .current {
-          color: #000;
+          color: #0B3D2E;
         }
         & .option{
-          color: #000;
+          color: #0B3D2E;
         }
       }
     }
@@ -349,7 +349,7 @@
       align-items: center;
       & span{
         font-size: 12px;
-        color: #FFB21D;
+        color: #F4B43E;
         &:not(:last-child){
           margin-right: 3px;
         }
@@ -372,7 +372,7 @@
       &.old-price{
         font-weight: 400;
         font-size: 16px;
-        color: rgba(77, 61, 48, 0.60);
+        color: rgba(42, 85, 70, 0.60);
         text-decoration-line: line-through;
       }
     }
@@ -445,7 +445,7 @@
             height: 40px;
             border-radius: 0;
             @include transition(all, .2s, linear);
-            border: 1px solid rgba($color: #000000, $alpha: 0.2);
+            border: 1px solid rgba($color: #0B3D2E, $alpha: 0.2);
             &:hover,
             &.active{
               box-shadow: none;
@@ -456,7 +456,7 @@
           }
           &:hover,
           &.active{
-            box-shadow: 0px 1px 2px rgba(1, 15, 28, 0.2);
+            box-shadow: 0px 1px 2px rgba(11, 61, 46, 0.2);
             & span[data-bg-color]{
               @include transform(translate(-50%, -50%) scale(.7));
             }
@@ -561,7 +561,7 @@
       &-sm{
         padding-bottom: 9px;
         margin-bottom: 25px;
-        border-bottom: 1px solid rgba(77, 61, 48, 0.10);
+        border-bottom: 1px solid rgba(42, 85, 70, 0.10);
         &-btn{
           font-size: 16px;
           margin-bottom: 10px;
@@ -621,7 +621,7 @@
         text-align: center;
         color: var(--tp-common-black);
         border-radius: 50%;
-        border: 1px solid #E6E7E8;
+        border: 1px solid #EBECE2;
         background: var(--tp-common-white);
         &:hover{
           border-color: var(--tp-common-black);
@@ -717,7 +717,7 @@
         & p{
           font-size: 17px;
           line-height: 1.8;
-          color: #55585B;
+          color: #476C5E;
           
         }
       }
@@ -747,7 +747,7 @@
               top: 11px;
               width: 4px;
               height: 4px;
-              background-color: #A8ACB0;
+              background-color: #A8B7AB;
               border-radius: 50%;
             }
           }
@@ -815,7 +815,7 @@
 
             & td{
               padding: 7px 24px;
-              border: 1px solid #E6E7E8;
+              border: 1px solid #EBECE2;
               &:first-child{
                 padding-left: 24px;
                 border-right: 0;
@@ -881,7 +881,7 @@
         &-rating{
           margin-right: 3px;
           & span{
-            color: #FFB21D;
+            color: #F4B43E;
           }
           & p{
             margin-left: 4px;
@@ -895,7 +895,7 @@
       &-rating{
         &-item{
           & > span{
-            color: #A0A2A4;
+            color: #9CAEA2;
             font-size: 15px;
             margin-right: 10px;
             
@@ -912,7 +912,7 @@
           }
           &-inner{
             height: 100%;
-            background-color: #FFB21D;
+            background-color: #F4B43E;
             display: inline-block;
             position: absolute;
             top: 0;
@@ -956,7 +956,7 @@
           & span{
             font-size: 10px;
             margin-right: 2px;
-            color: #FFB21D;
+            color: #F4B43E;
             
           }
         }
@@ -981,7 +981,7 @@
             width: 4px;
             height: 4px;
             border-radius: 50%;
-            background-color: #A8ACB0;
+            background-color: #A8B7AB;
           }
         }
         &-comment{
@@ -1019,7 +1019,7 @@
           &-icon{
             & span{
               font-size: 12px;
-              color: #FFB21D;
+              color: #F4B43E;
               
             }
           }
@@ -1036,7 +1036,7 @@
         & label{
           font-size: 16px;
           font-weight: 500;
-          color: #111013;
+          color: #0B3D2E;
           line-height: 1;
           margin-bottom: 12px;
           
@@ -1091,7 +1091,7 @@
   
         & label{
           font-size: 15px;
-          color: #55585B;
+          color: #476C5E;
           position: relative;
           padding-left: 26px;
           z-index: 1;
@@ -1105,7 +1105,7 @@
             height: 18px;
             line-height: 16px;
             text-align: center;
-            border: 1px solid #C3C7C9;
+            border: 1px solid #C5CEC3;
             z-index: -1;
             @include transition(all, .2s);
           }
@@ -1138,7 +1138,7 @@
           font-weight: 500;
           padding: 9px 45px;
           color: var(--tp-common-white);
-          border: 1px solid rgba(1, 15, 28, 0.08);
+          border: 1px solid rgba(11, 61, 46, 0.08);
           background-color: var(--tp-common-black);
           
           border-radius: 50px;
@@ -1149,19 +1149,19 @@
       }
     }
     &-bottom{
-      border-bottom: 1px solid #E0E2E3;
+      border-bottom: 1px solid #E5E7DD;
     }
     &-tab{
       &-nav{
         & .nav-tabs{
           padding-bottom: 12px;
-          border-bottom: 1px solid #E0E2E3;
+          border-bottom: 1px solid #E5E7DD;
           @media #{$xs} {
             padding-bottom: 0;
           }
           & .nav-link{
             font-size: 20px;
-            color: rgba($color: #000, $alpha: 0.6);
+            color: rgba($color: #0B3D2E, $alpha: 0.6);
             border: none;
             padding: 0;
             padding-left: 9px;
@@ -1262,7 +1262,7 @@
         text-align: center;
         display: inline-block;
         background-color: var(--tp-common-white);
-        box-shadow: 0px 1px 3px rgba(1, 15, 28, 0.1);
+        box-shadow: 0px 1px 3px rgba(11, 61, 46, 0.1);
         & svg{
           @extend %svg-2;
         }
@@ -1295,7 +1295,7 @@
 				height: 40px;
 				line-height: 38px;
 				text-align: center;
-                border: 1px solid rgba(1, 15, 28, 0.1);
+                border: 1px solid rgba(11, 61, 46, 0.1);
 				font-size: 16px;
 				font-weight: 500;
 				&:hover,
@@ -1321,7 +1321,7 @@
             border: none;
             & .nav-link{
                 font-size: 20px;
-                color: #A0A2A4;
+                color: #9CAEA2;
                 position: relative;
                 
                 padding: 0;
@@ -1340,11 +1340,11 @@
                         width: 6px;
                         height: 6px;
                         border-radius: 50%;
-                        background-color: #CED2D6;
+                        background-color: #D3D9CE;
                     }
                 }
                 &.active{
-                    color: var(--tp-theme-1);
+                    color: var(--tp-brand-sage);
                     .al-product-tab-tooltip{
                         opacity: 1;
                         visibility: visible;
@@ -1403,7 +1403,7 @@
                 @include transition();
             }
             &:hover{
-                color: var(--tp-theme-1);
+                color: var(--tp-brand-sage);
                 &::after{
                     left: 0;
                     right: auto;
@@ -1454,7 +1454,7 @@
             bottom: 0;
             width: 100%;
             height: 100%;
-            @include gradient((180deg, rgba(1, 15, 28, 0) 44.84%, rgba(1, 15, 28, 0.6) 100%));
+            @include gradient((180deg, rgba(11, 61, 46, 0) 44.84%, rgba(11, 61, 46, 0.6) 100%));
         }
         &-content{
             position: absolute;
@@ -1473,7 +1473,7 @@
             color: var(--tp-common-white);
             margin-bottom: 18px;
             & a{
-                background-image: linear-gradient(#fff, #fff), linear-gradient(#fff, #fff);
+                background-image: linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#FFFFFF, #FFFFFF);
                 background-size: 0% 1px, 0 1px;
                 background-position: 100% 100%, 0 81%;
                 background-repeat: no-repeat;
