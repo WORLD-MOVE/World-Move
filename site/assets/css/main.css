@@ -14379,6 +14379,7 @@ td.today.active.start-date.active.end-date.available {
 /*----------------------------------------*/
 /*  Home World Move: pesquisa e vantagens
 /*----------------------------------------*/
+@charset "UTF-8";
 .wm-search {
   display: flex;
   align-items: center;
@@ -14572,8 +14573,8 @@ td.today.active.start-date.active.end-date.available {
   color: var(--tp-brand-forest);
 }
 .wm-exp-level.is-desafiante {
-  background: var(--tp-brand-forest);
-  color: var(--tp-common-white);
+  background: #FDE2E0;
+  color: #D92D20;
 }
 
 .wm-exp-badge {
@@ -14702,6 +14703,219 @@ td.today.active.start-date.active.end-date.available {
   .wm-partner-thumb::before {
     background: linear-gradient(to top, var(--tp-brand-forest) 0%, rgba(11, 61, 46, 0) 50%);
   }
+}
+/* World Move Live */
+.wm-live .tp-counter-count-item {
+  text-align: center;
+}
+
+.wm-live-dot {
+  position: absolute;
+  top: 8px;
+  right: -26px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--tp-brand-sage);
+  animation: wmPulse 2s ease-out infinite;
+}
+
+@keyframes wmPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(94, 143, 107, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(94, 143, 107, 0);
+  }
+}
+.wm-live-label {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tp-brand-forest);
+}
+
+.wm-live-sub {
+  margin: 0;
+  font-size: 14px;
+  color: var(--tp-grey-1);
+}
+
+.wm-live-checks {
+  list-style: none;
+  margin: 50px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+}
+.wm-live-checks li {
+  font-size: 14px;
+  color: var(--tp-grey-1);
+}
+.wm-live-checks i {
+  color: var(--tp-brand-sage);
+  margin-right: 4px;
+}
+
+/* Primeiros parceiros */
+.wm-partners-invite-box {
+  max-width: 620px;
+  margin: 0 auto;
+}
+.wm-partners-invite-box p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--tp-brand-forest);
+}
+
+.wm-btn-founder {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: #E5A93C;
+  color: var(--tp-brand-forest);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+.wm-btn-founder:hover, .wm-btn-founder:focus-visible {
+  background: var(--tp-brand-amber);
+  color: var(--tp-brand-forest);
+}
+
+/* Carrossel de levadas */
+.wm-levadas {
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--tp-brand-forest);
+  padding: 26px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.wm-levadas:hover .wm-levadas-track {
+  animation-play-state: paused;
+}
+
+.wm-levadas-track {
+  display: flex;
+  width: max-content;
+  animation: wmLevadas 140s linear infinite;
+}
+
+@keyframes wmLevadas {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.wm-levadas-list {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0 14px;
+  list-style: none;
+}
+
+.wm-levadas-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.wm-levadas-item strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.15;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--tp-common-white);
+  white-space: nowrap;
+}
+.wm-levadas-item em {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 1px 8px;
+  border-radius: 4px;
+  font-style: normal;
+  font-size: 12px;
+  color: var(--tp-brand-mint);
+  background: rgba(183, 216, 183, 0.14);
+}
+.wm-levadas-item em.is-alt {
+  background: var(--tp-brand-amber);
+  color: var(--tp-brand-forest);
+}
+
+.wm-levadas-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: linear-gradient(160deg, var(--tp-brand-mint), var(--tp-brand-sage));
+  color: var(--tp-brand-forest);
+  font-size: 20px;
+}
+
+.wm-levadas-sep {
+  color: var(--tp-brand-mint);
+  font-size: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wm-levadas-track {
+    animation: none;
+  }
+  .wm-live-dot {
+    animation: none;
+    box-shadow: 0 0 0 6px rgba(183, 216, 183, 0.6);
+  }
+}
+/* Quem somos: promessa em vez de avaliação */
+.wm-about-promise p {
+  font-size: 19px;
+}
+
+.wm-about-promise-foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--tp-common-white);
+}
+.wm-about-promise-foot i {
+  font-size: 20px;
+  color: var(--tp-brand-mint);
+}
+
+.tp-about-3-thumb > img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.wm-award-icon {
+  font-size: 38px;
+  color: var(--tp-brand-forest);
+  line-height: 1;
+}
+
+.tp-about-3-awards-text small {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--tp-grey-1);
 }
 
 /*----------------------------------------*/
